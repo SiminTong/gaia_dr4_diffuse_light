@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gaia DR4 Diffuse-Light Candidates — Sky Atlas</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header>
+  <div class="title">
+    <h1>Gaia DR4 diffuse-light candidates</h1>
+    <p class="sub"><span id="n-total">373</span> visually inspected sources with significant extended emission ·
+      <span class="ppd-dot"></span> <span id="n-ppd">–</span> protoplanetary-disk hosts</p>
+  </div>
+  <div class="controls">
+    <div class="seg" role="group" aria-label="Coordinate frame">
+      <button data-frame="gal" class="on">Galactic</button><button data-frame="equ">Equatorial</button>
+    </div>
+    <label class="chk"><input type="checkbox" id="only-ppd"> Disks only</label>
+    <input id="search" type="search" placeholder="Search name, Gaia ID, type…" autocomplete="off">
+  </div>
+</header>
+
+<main>
+  <section id="map-wrap">
+    <svg id="sky" viewBox="-10 -10 1020 520" preserveAspectRatio="xMidYMid meet" aria-label="All-sky map"></svg>
+    <div id="tooltip" hidden></div>
+    <div class="legend">
+      <span><i class="lg ppd"></i>Protoplanetary disk host</span>
+      <span><i class="lg debris"></i>Debris disk</span>
+      <span><i class="lg other"></i>Other</span>
+      <span class="hint">Scroll to zoom · drag to pan · double-click to reset</span>
+    </div>
+  </section>
+
+  <aside id="panel">
+    <div id="panel-empty">
+      <h2>Select a source</h2>
+      <p>Click any point on the sky map, or a row in the table below, to see its Gaia DR4 quick-look image(s).
+        For protoplanetary-disk hosts, the SIMBAD bibliography from <span class="yrs">2011–2026</span> is listed too.</p>
+      <div id="build-info" class="muted"></div>
+    </div>
+    <div id="panel-body" hidden></div>
+  </aside>
+</main>
+
+<section id="table-wrap">
+  <div class="table-head">
+    <h2>All sources</h2><span id="n-shown" class="muted"></span>
+    <button id="dl-csv" class="ghost">Download table (CSV)</button>
+  </div>
+  <div class="table-scroll">
+    <table id="tbl">
+      <thead><tr>
+        <th data-k="main_id">Name</th><th data-k="source_id">Gaia DR4 source_id</th>
+        <th data-k="otype">Type</th><th data-k="ra" class="num">RA (°)</th><th data-k="dec" class="num">Dec (°)</th>
+        <th data-k="parallax" class="num">ϖ (mas)</th><th data-k="dist" class="num">d (pc)</th>
+        <th data-k="gmag" class="num">G</th><th data-k="ruwe" class="num">RUWE</th>
+        <th data-k="n_papers" class="num">Papers</th>
+      </tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+</section>
+
+<footer>
+  Images: Gaia DR4 quick-look images and supplementary data for 373 diffuse-light candidates (ESA/Gaia/DPAC).
+  Object types and bibliographies: <a href="https://simbad.cds.unistra.fr/" target="_blank" rel="noopener">SIMBAD</a>, CDS, Strasbourg.
+  Paper links open in <a href="https://ui.adsabs.harvard.edu/" target="_blank" rel="noopener">NASA ADS</a>.
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
