@@ -19,11 +19,13 @@ Usage
   python scripts/build_data.py              # images + SIMBAD (needs internet)
   python scripts/build_data.py --offline    # images + CSV classification only
 """
-import argparse, csv, json, re, sys, time, urllib.parse, urllib.request
+import argparse, csv, json, re, sys, time, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-SIMBAD_TAP = "https://simbad.cds.unistra.fr/simbad/sim-tap/sync"
+# SIMBAD TAP services: CDS Strasbourg first, then the Harvard mirror
+SIMBAD_SERVERS = ["https://simbad.cds.unistra.fr/simbad/sim-tap",
+                  "https://simbad.harvard.edu/simbad/sim-tap"]
 YEAR_MIN, YEAR_MAX = 2011, 2026
 CONE_ARCSEC = 5.0          # Gaia DR4 positions vs SIMBAD; generous for proper motion
 CACHE = ROOT / ".cache" / "simbad.json"
@@ -97,19 +99,67 @@ def scan_images(ids):
 
 
 # ----------------------------------------------------------------------------- SIMBAD
-def tap(query, retries=4):
-    data = urllib.parse.urlencode({"request": "doQuery", "lang": "adql", "format": "json",
-                                   "query": query}).encode()
-    for k in range(retries):
+class SimbadDown(Exception):
+    pass
+
+
+_state = {"server": None, "fails": 0}
+
+
+def _call(base, query, method):
+    params = {"REQUEST": "doQuery", "LANG": "ADQL", "FORMAT": "json", "QUERY": query}
+    enc = urllib.parse.urlencode(params)
+    if method == "GET":
+        req = urllib.request.Request(f"{base}/sync?{enc}", headers={"User-Agent": UA})
+    else:
+        req = urllib.request.Request(f"{base}/sync", data=enc.encode(), headers={
+            "User-Agent": UA, "Content-Type": "application/x-www-form-urlencoded"})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        js = json.load(r)
+    cols = [c["name"] for c in js["metadata"]]
+    return [dict(zip(cols, row)) for row in js["data"]]
+
+
+def _why(e):
+    """Status plus the first part of SIMBAD's error document, so the log says what went wrong."""
+    msg = str(e)
+    if hasattr(e, "read"):
         try:
-            req = urllib.request.Request(SIMBAD_TAP, data=data, headers={"User-Agent": UA})
-            with urllib.request.urlopen(req, timeout=60) as r:
-                js = json.load(r)
-            cols = [c["name"] for c in js["metadata"]]
-            return [dict(zip(cols, row)) for row in js["data"]]
-        except Exception as e:  # noqa: BLE001
-            print(f"  SIMBAD retry {k+1}: {e}", file=sys.stderr)
-            time.sleep(2 * (k + 1))
+            body = e.read().decode("utf-8", "replace")
+            info = re.findall(r'<INFO[^>]*name="QUERY_STATUS"[^>]*>(.*?)</INFO>', body, re.S)
+            msg += " | " + (info[0].strip() if info else re.sub(r"\s+", " ", body)[:300])
+        except Exception:  # noqa: BLE001
+            pass
+    return msg
+
+
+def tap(query):
+    """Run an ADQL query on the first SIMBAD TAP server that answers; None if it fails."""
+    servers = [_state["server"]] if _state["server"] else SIMBAD_SERVERS
+    for base in servers:
+        for method in ("POST", "GET"):
+            for attempt in range(2):
+                try:
+                    rows = _call(base, query, method)
+                    if _state["server"] != base:
+                        print(f"  using SIMBAD TAP at {base} ({method})")
+                    _state["server"], _state["fails"] = base, 0
+                    return rows
+                except urllib.error.HTTPError as e:
+                    print(f"  SIMBAD {base} {method}: {_why(e)}", file=sys.stderr)
+                    if e.code in (429, 500, 502, 503, 504) and attempt == 0:
+                        time.sleep(3)
+                        continue
+                    break
+                except Exception as e:  # noqa: BLE001  (timeouts, DNS, bad JSON)
+                    print(f"  SIMBAD {base} {method}: {e}", file=sys.stderr)
+                    if attempt == 0:
+                        time.sleep(3)
+                        continue
+                    break
+    _state["fails"] += 1
+    if _state["fails"] >= 3:
+        raise SimbadDown("three SIMBAD queries in a row failed on every server")
     return None
 
 
@@ -180,13 +230,18 @@ def main():
     if online:
         todo = [s for s in src if s["source_id"] not in cache["cone"] and s["ra"] is not None]
         print(f"SIMBAD cone searches: {len(todo)} to run, {len(src) - len(todo)} cached")
-        for i, s in enumerate(todo):
-            hits = simbad_cone(s["ra"], s["dec"])
-            if hits is not None:
-                cache["cone"][s["source_id"]] = hits[0] if hits else None
-            time.sleep(0.2)
-            if (i + 1) % 50 == 0:
-                print(f"  {i+1}/{len(todo)}")
+        try:
+            for i, s in enumerate(todo):
+                hits = simbad_cone(s["ra"], s["dec"])
+                if hits is not None:
+                    cache["cone"][s["source_id"]] = hits[0] if hits else None
+                time.sleep(0.2)
+                if (i + 1) % 50 == 0:
+                    print(f"  {i+1}/{len(todo)}")
+        except SimbadDown as e:
+            online = False
+            print(f"::warning::SIMBAD unavailable ({e}); building without it. "
+                  "The page will query SIMBAD from the browser instead.")
 
     for s in src:
         h = cache["cone"].get(s["source_id"])
@@ -207,11 +262,15 @@ def main():
     if online:
         todo = [s for s in ppd if str(s["simbad_oid"]) not in cache["refs"]]
         print(f"Bibliographies {YEAR_MIN}-{YEAR_MAX}: {len(todo)} to fetch, {len(ppd) - len(todo)} cached")
-        for s in todo:
-            refs = simbad_refs(s["simbad_oid"])
-            if refs is not None:
-                cache["refs"][str(s["simbad_oid"])] = refs
-            time.sleep(0.2)
+        try:
+            for s in todo:
+                refs = simbad_refs(s["simbad_oid"])
+                if refs is not None:
+                    cache["refs"][str(s["simbad_oid"])] = refs
+                time.sleep(0.2)
+        except SimbadDown as e:
+            print(f"::warning::SIMBAD unavailable while fetching papers ({e}); kept what was fetched.")
+    if cache["cone"] or cache["refs"]:
         CACHE.parent.mkdir(exist_ok=True)
         json.dump(cache, open(CACHE, "w"))
     for s in ppd:

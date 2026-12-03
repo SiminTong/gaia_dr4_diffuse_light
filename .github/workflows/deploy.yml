@@ -36,7 +36,20 @@ jobs:
           path: .cache
           key: simbad-${{ steps.stamp.outputs.month }}-${{ hashFiles('data/sources.csv', 'scripts/build_data.py') }}
 
+      - name: Check SIMBAD TAP (diagnostic only)
+        continue-on-error: true
+        run: |
+          for host in simbad.cds.unistra.fr simbad.harvard.edu; do
+            echo "=== $host ==="
+            curl -sS -i -m 30 -G "https://$host/simbad/sim-tap/sync" \
+              --data-urlencode "REQUEST=doQuery" --data-urlencode "LANG=ADQL" \
+              --data-urlencode "FORMAT=json" \
+              --data-urlencode "QUERY=SELECT TOP 1 main_id, otype FROM basic WHERE main_id = 'V* TW Hya'" \
+              | head -c 1500; echo
+          done
+
       - name: Match images, cross-match SIMBAD, fetch 2011-2026 papers
+        timeout-minutes: 30
         run: python scripts/build_data.py
 
       - name: Assemble site
