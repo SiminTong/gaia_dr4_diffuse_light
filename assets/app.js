@@ -219,7 +219,7 @@
     history.replaceState(null, "", "#" + id);
     markSel();
     document.querySelectorAll("#tbl tbody tr").forEach(tr => tr.classList.toggle("sel", tr.dataset.id === id));
-    if (scroll) { const tr = $(`#tbl tbody tr[data-id="${id}"]`); if (tr) tr.scrollIntoView({ block: "nearest" }); }
+    if (scroll) scrollRowIntoTable(id);
     $("#panel-empty").hidden = true;
     const body = $("#panel-body"); body.hidden = false;
     const imgs = S.images[id] || [], supp = S.supp[id] || [];
@@ -247,6 +247,17 @@
     body.querySelectorAll(".gallery img").forEach(im => im.addEventListener("click", () => lightbox(im.src)));
     body.scrollTop = 0; $("#panel").scrollTop = 0;
     if (s.ppd) renderPapers(s);
+  }
+
+  // Bring the selected row into view inside the table's own scroll box only;
+  // the page itself does not move.
+  function scrollRowIntoTable(id) {
+    const box = $(".table-scroll"), tr = $(`#tbl tbody tr[data-id="${id}"]`);
+    if (!box || !tr) return;
+    const head = $("#tbl thead").offsetHeight;
+    const rowTop = tr.getBoundingClientRect().top - box.getBoundingClientRect().top + box.scrollTop;
+    const target = rowTop - head - (box.clientHeight - head - tr.offsetHeight) / 2;
+    box.scrollTo({ top: Math.max(0, target), behavior: "smooth" });
   }
 
   function lightbox(src) {
