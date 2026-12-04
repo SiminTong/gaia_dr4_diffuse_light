@@ -1,7 +1,6 @@
-/* Gaia DR4 diffuse-light atlas — sky map, image viewer and SIMBAD bibliographies */
+/* Gaia DR4 diffuse-light atlas — sky map, image viewer and arXiv papers of disk hosts */
 (() => {
   "use strict";
-  const SIMBAD_TAP = "https://simbad.cds.unistra.fr/simbad/sim-tap/sync";
   const YEARS = [2011, 2026];
   const W = 1000, H = 500;              // projection box (2:1 Hammer–Aitoff)
   const D2R = Math.PI / 180;
@@ -71,7 +70,7 @@
     $("#build-info").innerHTML =
       `Data built ${esc(S.meta.built || "?")}. ` +
       (nImg ? `Gaia images available for ${nImg} sources. ` : `<b>No Gaia images uploaded yet</b> — add the PNGs to the <code>images/</code> folder of the repository. `) +
-      (nPap ? `SIMBAD bibliographies cached for ${nPap} disk hosts.` : `Bibliographies are fetched live from SIMBAD when you open a disk host.`);
+      (nPap ? `arXiv papers found for ${nPap} disk hosts.` : `arXiv papers for disk hosts appear after the GitHub Action has searched arXiv.`);
     drawMap(); drawTable();
     const h = decodeURIComponent(location.hash.slice(1));
     if (h && S.byId[h]) select(h, false);
@@ -229,18 +228,18 @@
     body.innerHTML = `
       <h2>${esc(s.name)}</h2>
       <div>${s.ppd ? `<span class="badge ppd">Protoplanetary-disk host</span>` : ""}${s.debris ? `<span class="badge debris">${esc(s.debris)}</span>` : ""}
-        ${s.otype ? `<span class="badge">SIMBAD: ${esc(s.otype)}</span>` : `<span class="badge">no SIMBAD match in CSV</span>`}</div>
+        ${s.otype ? `<span class="badge">SIMBAD: ${esc(s.otype)}</span>` : `<span class="badge">no SIMBAD name in CSV</span>`}</div>
       ${s.ppd_reason ? `<div class="muted" style="font-size:12.5px">${esc(s.ppd_reason)}</div>` : ""}
       <dl class="facts">
+        ${s.common_name && s.common_name !== s.main_id ? `<dt>Common name</dt><dd>${esc(s.common_name)}</dd>` : ""}
         <dt>Gaia DR4 source_id</dt><dd>${s.source_id}</dd>
         <dt>RA, Dec (°)</dt><dd>${fmt(s.ra, 4)}, ${fmt(s.dec, 4)}</dd>
         <dt>l, b (°)</dt><dd>${fmt(s.l, 3)}, ${fmt(s.b, 3)}</dd>
         <dt>Parallax</dt><dd>${fmt(s.parallax, 3)} mas${s.dist ? ` (≈ ${fmt(s.dist, 0)} pc)` : ""}</dd>
         <dt>G</dt><dd>${fmt(s.gmag, 3)} mag</dd>
         <dt>RUWE</dt><dd>${fmt(s.ruwe, 3)}</dd>
-        ${s.simbad_main_id ? `<dt>SIMBAD cone match</dt><dd>${esc(s.simbad_main_id)} (${fmt(s.simbad_sep_arcsec, 2)}″)</dd>` : ""}
       </dl>
-      <div class="links"><a href="${simbadURL}" target="_blank" rel="noopener">SIMBAD (5″ cone)</a><a href="${gaiaURL}" target="_blank" rel="noopener">Gaia archive</a></div>
+      <div class="links"><a href="${simbadURL}" target="_blank" rel="noopener">SIMBAD (5″ cone)</a>${s.ppd && s.names && s.names.length ? `<a href="${arxivSearchURL(s.names)}" target="_blank" rel="noopener">arXiv</a>` : ""}<a href="${gaiaURL}" target="_blank" rel="noopener">Gaia archive</a></div>
       ${imgs.length ? `<div class="gallery${imgs.length > 1 ? " multi" : ""}">${imgs.map(p => `<figure><img src="${esc(p)}" alt="Gaia DR4 image of ${esc(s.name)}" loading="lazy"><figcaption>${esc(p.split("/").pop())}</figcaption></figure>`).join("")}</div>`
         : `<div class="noimg">No Gaia image found for this source in <code>data/images.json</code>.${Object.keys(S.images).length ? "" : " Upload the PNGs to the repository&#39;s <code>images/</code> folder; the site rebuilds automatically."}</div>`}
       ${supp.length ? `<details class="supp"><summary>Supplementary files (${supp.length})</summary>${supp.map(p => `<a href="${esc(p)}" download>${esc(p.split("/").pop())}</a>`).join("")}</details>` : ""}
@@ -255,57 +254,73 @@
     d.addEventListener("click", () => d.remove()); document.body.appendChild(d);
   }
 
-  // ---------------------------------------------------------------- papers
-  async function tap(query) {
-    const body = new URLSearchParams({ request: "doQuery", lang: "adql", format: "json", query });
-    const r = await fetch(SIMBAD_TAP, { method: "POST", body });
-    if (!r.ok) throw new Error("SIMBAD HTTP " + r.status);
-    const js = await r.json(); const cols = js.metadata.map(c => c.name);
-    return js.data.map(row => Object.fromEntries(row.map((v, i) => [cols[i], v])));
+  // ---------------------------------------------------------------- papers (arXiv)
+  function arxivSearchURL(names) {
+    const q = names.map(n => `"${n}"`).join(" OR ");
+    return `https://arxiv.org/search/advanced?advanced=&terms-0-operator=AND&terms-0-term=${encodeURIComponent(q)}&terms-0-field=abstract&date-filter_by=date_range&date-from_date=${YEARS[0]}-01-01&date-to_date=${YEARS[1]}-12-31&size=200&order=-announced_date_first`;
   }
-  async function livePapers(s) {
-    const rad = 5 / 3600;
-    const hits = await tap(`SELECT TOP 1 b.oid, b.main_id, DISTANCE(POINT('ICRS',b.ra,b.dec),POINT('ICRS',${s.ra},${s.dec})) AS dist FROM basic AS b WHERE CONTAINS(POINT('ICRS',b.ra,b.dec),CIRCLE('ICRS',${s.ra},${s.dec},${rad}))=1 ORDER BY dist`);
-    if (!hits.length) return { simbad_main_id: null, n: 0, refs: [] };
-    const refs = await tap(`SELECT r.bibcode, r.year, r.title, r.journal, r.volume, r.page FROM has_ref AS h JOIN ref AS r ON r.oidbib=h.oidbibref WHERE h.oidref=${hits[0].oid} AND r.year>=${YEARS[0]} AND r.year<=${YEARS[1]} ORDER BY r.year DESC, r.bibcode DESC`);
-    return { simbad_main_id: hits[0].main_id, n: refs.length, refs, live: true };
+  function adsSearchURL(names) {
+    const q = `(${names.map(n => `full:"${n}"`).join(" OR ")}) year:${YEARS[0]}-${YEARS[1]}`;
+    return `https://ui.adsabs.harvard.edu/search/q=${encodeURIComponent(q)}&sort=date%20desc`;
+  }
+  function authorStr(p) {
+    const a = p.authors || [];
+    if (!a.length) return "";
+    const last = x => x.split(" ").slice(-1)[0];
+    if (p.n_authors > 2) return `${last(a[0])} et al.`;
+    return a.map(last).join(" & ");
   }
 
-  async function renderPapers(s) {
+  function renderPapers(s) {
     const box = $("#papers");
-    let P = S.papers[s.source_id];
-    if (!P) {
-      box.innerHTML = `<div class="papers-head"><h3>Papers ${YEARS[0]}–${YEARS[1]}</h3></div><p class="muted">Querying SIMBAD…</p>`;
-      try { P = await livePapers(s); S.papers[s.source_id] = P; s.n_papers = P.n; drawTable(); }
-      catch (err) {
-        box.innerHTML = `<div class="papers-head"><h3>Papers ${YEARS[0]}–${YEARS[1]}</h3></div>
-          <p class="muted">Could not reach SIMBAD from the browser (${esc(err.message)}). The GitHub Action caches bibliographies in <code>data/papers.json</code>.
-          <a href="https://simbad.cds.unistra.fr/simbad/sim-coo?Coord=${s.ra}%20${s.dec >= 0 ? "%2B" : ""}${s.dec}&Radius=5&Radius.unit=arcsec" target="_blank" rel="noopener">Open in SIMBAD</a>.</p>`;
-        return;
-      }
-      if (S.sel !== s.source_id) return;
+    const names = s.names || (s.common_name ? [s.common_name] : []);
+    const links = names.length ? `<div class="muted" style="font-size:12px;margin-top:4px">Searched as ${names.map(n => `“${esc(n)}”`).join(", ")} ·
+        <a href="${arxivSearchURL(names)}" target="_blank" rel="noopener">arXiv search</a> ·
+        <a href="${adsSearchURL(names)}" target="_blank" rel="noopener">ADS full-text search</a></div>` : "";
+    const P = S.papers[s.source_id];
+    if (!names.length) {
+      box.innerHTML = `<div class="papers-head"><h3>arXiv papers ${YEARS[0]}–${YEARS[1]}</h3></div><p class="muted">No common name to search arXiv with.</p>`;
+      return;
     }
-    const draw = (q = "") => {
-      const refs = (P.refs || []).filter(r => !q || (`${r.title} ${r.bibcode} ${r.journal}`).toLowerCase().includes(q.toLowerCase()));
+    if (!P) {
+      box.innerHTML = `<div class="papers-head"><h3>arXiv papers ${YEARS[0]}–${YEARS[1]}</h3></div>${links}
+        <p class="muted">Not searched yet — the GitHub Action fills this in on its next run.</p>`;
+      return;
+    }
+    const st = { q: "", disk: false };
+    const draw = () => {
+      const q = st.q.toLowerCase();
+      const list = (P.papers || []).filter(p => (!st.disk || p.disk) && (!q || `${p.title} ${(p.authors || []).join(" ")} ${p.journal_ref || ""} ${p.id}`.toLowerCase().includes(q)));
       let html = "", yr = null;
-      for (const r of refs) {
-        if (r.year !== yr) { if (yr !== null) html += "</ol>"; yr = r.year; html += `<div class="yr">${yr}</div><ol class="refs">`; }
-        const ads = `https://ui.adsabs.harvard.edu/abs/${encodeURIComponent(r.bibcode)}/abstract`;
-        const jr = [r.journal, r.volume, r.page].filter(Boolean).join(" ");
-        html += `<li><a class="t" href="${ads}" target="_blank" rel="noopener">${esc(r.title || r.bibcode)}</a><div class="j">${esc(jr)} · ${esc(r.bibcode)}</div></li>`;
+      for (const p of list) {
+        if (p.year !== yr) { if (yr !== null) html += "</ol>"; yr = p.year; html += `<div class="yr">${yr}</div><ol class="refs">`; }
+        const abs = `https://arxiv.org/abs/${p.id}`;
+        const extra = [
+          `<a href="${abs}" target="_blank" rel="noopener">arXiv:${esc(p.id)}</a>`,
+          `<a href="https://arxiv.org/pdf/${p.id}" target="_blank" rel="noopener">PDF</a>`,
+          p.doi ? `<a href="https://doi.org/${esc(p.doi)}" target="_blank" rel="noopener">DOI</a>` : "",
+        ].filter(Boolean).join(" · ");
+        html += `<li><a class="t" href="${abs}" target="_blank" rel="noopener">${esc(p.title)}</a>
+          <div class="j">${esc(authorStr(p))}${p.journal_ref ? " · " + esc(p.journal_ref) : ""}${p.in_title ? ' · <span class="tag">in title</span>' : ""}${p.disk ? ' · <span class="tag">disk</span>' : ""}</div>
+          <div class="j">${extra}</div></li>`;
       }
       if (yr !== null) html += "</ol>";
-      return { html: html || `<p class="muted">No SIMBAD references in ${YEARS[0]}–${YEARS[1]}.</p>`, n: refs.length };
+      $("#plist").innerHTML = html || `<p class="muted">No arXiv paper from ${YEARS[0]}–${YEARS[1]} names this target in its title or abstract.</p>`;
+      $("#pn").textContent = `(${list.length})`;
     };
-    const first = draw();
-    box.innerHTML = `<div class="papers-head"><h3>Papers ${YEARS[0]}–${YEARS[1]} <span class="muted" id="pn">(${first.n})</span></h3>
-        <input id="pq" type="search" placeholder="Filter titles…"><button class="ghost" id="pcsv">CSV</button></div>
-      <div class="muted" style="font-size:12px">From the SIMBAD bibliography of ${esc(P.simbad_main_id || s.name)}${P.live ? " (live query)" : ""}.</div>
-      <div id="plist">${first.html}</div>`;
-    $("#pq").addEventListener("input", e => { const r = draw(e.target.value); $("#plist").innerHTML = r.html; $("#pn").textContent = `(${r.n})`; });
+    box.innerHTML = `<div class="papers-head"><h3>arXiv papers ${YEARS[0]}–${YEARS[1]} <span class="muted" id="pn"></span></h3>
+        <input id="pq" type="search" placeholder="Filter titles, authors…"><button class="ghost" id="pcsv">CSV</button></div>
+      <label class="chk" style="font-size:12.5px;margin-top:6px"><input type="checkbox" id="pdisk"> Only papers whose abstract mentions a disk</label>
+      ${links}
+      <div id="plist"></div>`;
+    draw();
+    $("#pq").addEventListener("input", e => { st.q = e.target.value; draw(); });
+    $("#pdisk").addEventListener("change", e => { st.disk = e.target.checked; draw(); });
     $("#pcsv").addEventListener("click", () => {
-      const lines = ["year,bibcode,journal,volume,page,title"].concat((P.refs || []).map(r => [r.year, r.bibcode, r.journal, r.volume, r.page, r.title].map(v => `"${String(v ?? "").replace(/"/g, '""')}"`).join(",")));
-      download(`papers_${(s.main_id || s.source_id).replace(/[^\w+-]+/g, "_")}.csv`, lines.join("\n"));
+      const lines = ["date,arxiv_id,first_author,n_authors,title,journal_ref,doi,url"].concat((P.papers || []).map(p =>
+        [p.date, p.id, (p.authors || [])[0], p.n_authors, p.title, p.journal_ref, p.doi, `https://arxiv.org/abs/${p.id}`]
+          .map(v => `"${String(v ?? "").replace(/"/g, '""')}"`).join(",")));
+      download(`arxiv_${(s.common_name || s.source_id).replace(/[^\w+-]+/g, "_")}.csv`, lines.join("\n"));
     });
   }
 

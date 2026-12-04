@@ -7,8 +7,9 @@ significant diffuse emission.
   hosts are highlighted in orange, known debris disks in teal. Scroll to zoom, drag to pan.
 * **Click a source** (on the map or in the table) to see its Gaia DR4 quick-look image(s), basic astrometry
   and links to SIMBAD.
-* **Protoplanetary-disk hosts** also list every paper in their SIMBAD bibliography from **2011–2026**,
-  with links to NASA ADS, a title filter and CSV export.
+* **Protoplanetary-disk hosts** also list the **arXiv papers from 2011–2026** that name the target in their
+  title or abstract, with links to the arXiv abstract, PDF and DOI, a filter, a "disk-related only" switch,
+  CSV export, and one-click arXiv and ADS full-text searches for the same names.
 * Every source has a shareable URL: `…/#<gaia_source_id>`.
 
 ## Adding the Gaia images
@@ -30,12 +31,23 @@ lists any that did not.
 1. Reads `data/sources.csv` (source_id, ra, dec, parallax, G, RUWE, SIMBAD main_id / otype).
 2. Scans `images/` and matches each PNG to a source: the longest `source_id` that starts a
    run of digits in the file name.
-3. Cone-searches SIMBAD (TAP, 5″) around each Gaia position. This gives object types to the
-   58 sources without a `main_id` in the CSV.
-4. Flags disk hosts and downloads their SIMBAD bibliographies (`ref.year` 2011–2026).
+3. Flags disk hosts (below) and turns each SIMBAD name into the common name(s) used in papers:
+   `V* TW Hya` → "TW Hya", "TW Hydrae"; `EM* LkHA 25` → "LkHa 25"; `HD 100546` → "HD 100546",
+   "HD100546". Extra names (e.g. HD 135344B = SAO 206462) are in `ALIASES`; `OVERRIDE` replaces or
+   switches off the search for a target.
+4. Searches the arXiv API for those names in titles and abstracts, submitted 2011–2026, and keeps
+   only papers whose title or abstract really contains one of the names (arXiv's phrase search is
+   loose; "TW Hya association" alone does not count).
 5. Writes `data/sources.json`, `data/images.json`, `data/papers.json`.
 
-SIMBAD answers are cached for a month, so pushing new images does not re-query SIMBAD.
+The arXiv search respects arXiv's limit of one request every 3 s. Results are kept in
+`data/papers.json` and the Actions cache; a push only searches targets not yet searched, and the
+monthly run searches everything again (keeping the old list for any target whose search fails).
+To search again by hand: `python scripts/build_data.py --refresh`.
+
+**Limitation:** arXiv indexes titles and abstracts only, so a target studied inside a survey paper
+without being named in the abstract is missed. Each disk host's panel links to an ADS full-text
+search for the same names, which finds those too.
 
 ### Which sources count as protoplanetary-disk hosts
 
@@ -46,9 +58,7 @@ with hand overrides at the top of `scripts/build_data.py`:
 * forced **in**: HD 100546 (SIMBAD `Be*`, a Herbig Be star with a well-known disk)
 * forced **out**: HD 111520 (SIMBAD `Or*`, but an edge-on debris disk)
 
-With the CSV types alone this gives 106 hosts; the SIMBAD cone search can add more among the
-unnamed sources. Edit `PPD_OTYPES`, `FORCE_PPD` and `FORCE_NOT_PPD` to change the selection.
-
+This gives 106 disk hosts (105 searched on arXiv; [M81] I-497 has no usable common name). 
 ## Setup
 
 1. In **Settings → Pages**, set *Source* to **GitHub Actions**.
@@ -58,13 +68,12 @@ unnamed sources. Edit `PPD_OTYPES`, `FORCE_PPD` and `FORCE_NOT_PPD` to change th
 ### Local preview
 
 ```bash
-python scripts/build_data.py            # needs internet for SIMBAD; --offline skips it
+python scripts/build_data.py            # needs internet for arXiv; --offline skips it
 python -m http.server 8000              # then open http://localhost:8000
 ```
 
-If `data/papers.json` is missing, the page queries SIMBAD live from the browser when you open a disk host.
 
 ## Credits
 
 Gaia DR4 quick-look images: ESA/Gaia/DPAC.
-Object types and bibliographies: SIMBAD, CDS, Strasbourg. Paper links: NASA ADS.
+Object names and types: SIMBAD, CDS, Strasbourg. Papers: arXiv (thank you to arXiv for use of its open access interoperability).

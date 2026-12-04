@@ -1,11 +1,11 @@
 {
  "meta": {
-  "built": "2026-12-03 23:57 UTC",
-  "simbad": false,
+  "built": "2026-12-04 00:12 UTC",
   "years": [
    2011,
    2026
   ],
+  "papers_source": "arXiv",
   "ppd_otypes": {
    "TT*": "T Tauri star",
    "TT?": "T Tauri candidate",
@@ -31,11 +31,16 @@
    "ruwe": 1.493,
    "main_id": "V* DZ Cha",
    "otype": "TT*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "T Tauri star",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "DZ Cha",
+    "DZ Chamaeleontis"
+   ],
+   "common_name": "DZ Cha",
+   "n_papers": 2
   },
   {
    "source_id": "3410392015152613760",
@@ -46,11 +51,16 @@
    "ruwe": 1.146,
    "main_id": "HD 285893",
    "otype": "TT*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "T Tauri star",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "HD 285893",
+    "HD285893"
+   ],
+   "common_name": "HD 285893",
+   "n_papers": 0
   },
   {
    "source_id": "3441692671653970688",
@@ -61,11 +71,15 @@
    "ruwe": 1.23,
    "main_id": "UCAC4 587-019214",
    "otype": "Y*?",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Young stellar object candidate",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "UCAC4 587-019214"
+   ],
+   "common_name": "UCAC4 587-019214",
+   "n_papers": 0
   },
   {
    "source_id": "541795319640750720",
@@ -76,7 +90,6 @@
    "ruwe": 1.106,
    "main_id": "",
    "otype": "",
-   "otype_source": "",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
@@ -91,11 +104,14 @@
    "ruwe": 1.256,
    "main_id": "TYC 3218-2319-1",
    "otype": "*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "TYC 3218-2319-1"
+   ],
+   "common_name": "TYC 3218-2319-1"
   },
   {
    "source_id": "1990060353443655808",
@@ -106,11 +122,14 @@
    "ruwe": 1.421,
    "main_id": "LS III +51 42",
    "otype": "Em*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "LS III +51 42"
+   ],
+   "common_name": "LS III +51 42"
   },
   {
    "source_id": "5997490206145065088",
@@ -121,11 +140,15 @@
    "ruwe": 1.847,
    "main_id": "IRAS 16051-3820",
    "otype": "Or*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "IRAS 16051-3820"
+   ],
+   "common_name": "IRAS 16051-3820",
+   "n_papers": 0
   },
   {
    "source_id": "565507868441719424",
@@ -136,7 +159,6 @@
    "ruwe": 1.04,
    "main_id": "",
    "otype": "",
-   "otype_source": "",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
@@ -151,7 +173,6 @@
    "ruwe": 1.105,
    "main_id": "",
    "otype": "",
-   "otype_source": "",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
@@ -166,11 +187,14 @@
    "ruwe": 1.142,
    "main_id": "CD-54 5573",
    "otype": "pA*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "CD-54 5573"
+   ],
+   "common_name": "CD-54 5573"
   },
   {
    "source_id": "6063703586653222144",
@@ -181,11 +205,14 @@
    "ruwe": 1.102,
    "main_id": "CD-55 5174",
    "otype": "pA*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "CD-55 5174"
+   ],
+   "common_name": "CD-55 5174"
   },
   {
    "source_id": "216711237870475904",
@@ -196,7 +223,6 @@
    "ruwe": 1.166,
    "main_id": "",
    "otype": "",
-   "otype_source": "",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
@@ -211,11 +237,16 @@
    "ruwe": null,
    "main_id": "V* TY CrA",
    "otype": "Ae*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Herbig Ae/Be star",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "TY CrA",
+    "TY Coronae Australis"
+   ],
+   "common_name": "TY CrA",
+   "n_papers": 1
   },
   {
    "source_id": "5520741826895416704",
@@ -226,11 +257,15 @@
    "ruwe": 0.985,
    "main_id": "TOI-610",
    "otype": "Y*O",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Young stellar object",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "TOI-610"
+   ],
+   "common_name": "TOI-610",
+   "n_papers": 0
   },
   {
    "source_id": "5698817012142459136",
@@ -241,11 +276,14 @@
    "ruwe": 5.243,
    "main_id": "IRAS 08005-2356",
    "otype": "AB*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "IRAS 08005-2356"
+   ],
+   "common_name": "IRAS 08005-2356"
   },
   {
    "source_id": "3326715851681467904",
@@ -256,11 +294,15 @@
    "ruwe": 6.281,
    "main_id": "EM* LkHA 25",
    "otype": "Ae*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Herbig Ae/Be star",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "LkHa 25"
+   ],
+   "common_name": "LkHa 25",
+   "n_papers": 0
   },
   {
    "source_id": "4107938581416858624",
@@ -271,11 +313,14 @@
    "ruwe": 1.046,
    "main_id": "2MASS J17181161-2759023",
    "otype": "LP*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "2MASS J17181161-2759023"
+   ],
+   "common_name": "2MASS J17181161-2759023"
   },
   {
    "source_id": "3443835551101115008",
@@ -286,11 +331,14 @@
    "ruwe": 1.758,
    "main_id": "IRAS 05533+3022",
    "otype": "LP?",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "IRAS 05533+3022"
+   ],
+   "common_name": "IRAS 05533+3022"
   },
   {
    "source_id": "40063115637279744",
@@ -301,7 +349,6 @@
    "ruwe": 0.97,
    "main_id": "",
    "otype": "",
-   "otype_source": "",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
@@ -316,11 +363,16 @@
    "ruwe": 1.253,
    "main_id": "V* BO Cep",
    "otype": "Ae*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Herbig Ae/Be star",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "BO Cep",
+    "BO Cephei"
+   ],
+   "common_name": "BO Cep",
+   "n_papers": 0
   },
   {
    "source_id": "6877824567550336896",
@@ -331,11 +383,14 @@
    "ruwe": 2.567,
    "main_id": "V* R Cap",
    "otype": "C*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "R Cap"
+   ],
+   "common_name": "R Cap"
   },
   {
    "source_id": "5977447822843189120",
@@ -346,11 +401,14 @@
    "ruwe": 4.132,
    "main_id": "IRAS 16567-3627",
    "otype": "PN?",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "IRAS 16567-3627"
+   ],
+   "common_name": "IRAS 16567-3627"
   },
   {
    "source_id": "5407536006622793984",
@@ -361,7 +419,6 @@
    "ruwe": 1.251,
    "main_id": "",
    "otype": "",
-   "otype_source": "",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
@@ -376,11 +433,15 @@
    "ruwe": 1.278,
    "main_id": "UCAC4 095-036343",
    "otype": "Y*?",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Young stellar object candidate",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "UCAC4 095-036343"
+   ],
+   "common_name": "UCAC4 095-036343",
+   "n_papers": 0
   },
   {
    "source_id": "4042549284875479296",
@@ -391,11 +452,14 @@
    "ruwe": 4.179,
    "main_id": "IRAS 18019-3403",
    "otype": "pA?",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "IRAS 18019-3403"
+   ],
+   "common_name": "IRAS 18019-3403"
   },
   {
    "source_id": "3213014868922447232",
@@ -406,11 +470,15 @@
    "ruwe": 1.917,
    "main_id": "2MASS J05065551-0321132",
    "otype": "TT*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "T Tauri star",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "2MASS J05065551-0321132"
+   ],
+   "common_name": "2MASS J05065551-0321132",
+   "n_papers": 0
   },
   {
    "source_id": "4318934003785783680",
@@ -421,11 +489,15 @@
    "ruwe": 7.213,
    "main_id": "V* HM Sge",
    "otype": "Sy*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "HM Sge",
+    "HM Sagittae"
+   ],
+   "common_name": "HM Sge"
   },
   {
    "source_id": "4265817146810130432",
@@ -436,11 +508,14 @@
    "ruwe": 2.391,
    "main_id": "IRAS 18582+0001",
    "otype": "pA?",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "IRAS 18582+0001"
+   ],
+   "common_name": "IRAS 18582+0001"
   },
   {
    "source_id": "2015785313459952128",
@@ -451,11 +526,14 @@
    "ruwe": 1.863,
    "main_id": "IRAS 23304+6147",
    "otype": "pA*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "IRAS 23304+6147"
+   ],
+   "common_name": "IRAS 23304+6147"
   },
   {
    "source_id": "3704116483406003072",
@@ -466,11 +544,14 @@
    "ruwe": 2.138,
    "main_id": "V* RU Vir",
    "otype": "C*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "RU Vir"
+   ],
+   "common_name": "RU Vir"
   },
   {
    "source_id": "6725658549212554496",
@@ -481,11 +562,15 @@
    "ruwe": 1.039,
    "main_id": "HD 325037",
    "otype": "*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "HD 325037",
+    "HD325037"
+   ],
+   "common_name": "HD 325037"
   },
   {
    "source_id": "6199395656645838976",
@@ -496,11 +581,17 @@
    "ruwe": null,
    "main_id": "HD 135344B",
    "otype": "Or*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "HD 135344B",
+    "HD135344B",
+    "SAO 206462"
+   ],
+   "common_name": "HD 135344B",
+   "n_papers": 48
   },
   {
    "source_id": "5923760667266961408",
@@ -511,11 +602,14 @@
    "ruwe": 1.795,
    "main_id": "CD-53 7049",
    "otype": "PN",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "CD-53 7049"
+   ],
+   "common_name": "CD-53 7049"
   },
   {
    "source_id": "1822346278591918336",
@@ -526,11 +620,15 @@
    "ruwe": 17.811,
    "main_id": "V* QY Sge",
    "otype": "pA*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "QY Sge",
+    "QY Sagittae"
+   ],
+   "common_name": "QY Sge"
   },
   {
    "source_id": "1367102319545324288",
@@ -541,11 +639,15 @@
    "ruwe": 1.131,
    "main_id": "HD 161796",
    "otype": "pA*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "HD 161796",
+    "HD161796"
+   ],
+   "common_name": "HD 161796"
   },
   {
    "source_id": "2223441007923049600",
@@ -556,11 +658,16 @@
    "ruwe": 1.061,
    "main_id": "V* BH Cep",
    "otype": "Ae*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Herbig Ae/Be star",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "BH Cep",
+    "BH Cephei"
+   ],
+   "common_name": "BH Cep",
+   "n_papers": 0
   },
   {
    "source_id": "4275724472431658752",
@@ -571,7 +678,6 @@
    "ruwe": 2.609,
    "main_id": "",
    "otype": "",
-   "otype_source": "",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
@@ -586,11 +692,16 @@
    "ruwe": 1.561,
    "main_id": "HD 100546",
    "otype": "Be*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Herbig Be star with a well-studied protoplanetary disk (SIMBAD otype Be*)",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "HD 100546",
+    "HD100546"
+   ],
+   "common_name": "HD 100546",
+   "n_papers": 100
   },
   {
    "source_id": "4062962650299888640",
@@ -601,11 +712,14 @@
    "ruwe": 2.208,
    "main_id": "IRC -30364",
    "otype": "C*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "IRC -30364"
+   ],
+   "common_name": "IRC -30364"
   },
   {
    "source_id": "511165811916350336",
@@ -616,7 +730,6 @@
    "ruwe": 3.08,
    "main_id": "",
    "otype": "",
-   "otype_source": "",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
@@ -631,11 +744,16 @@
    "ruwe": 3.612,
    "main_id": "V* AT Pyx",
    "otype": "Or*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "AT Pyx",
+    "AT Pyxidis"
+   ],
+   "common_name": "AT Pyx",
+   "n_papers": 2
   },
   {
    "source_id": "3431894343721892352",
@@ -646,11 +764,16 @@
    "ruwe": null,
    "main_id": "HD 256959",
    "otype": "TT*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "T Tauri star",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "HD 256959",
+    "HD256959"
+   ],
+   "common_name": "HD 256959",
+   "n_papers": 0
   },
   {
    "source_id": "2283081473548728704",
@@ -661,11 +784,16 @@
    "ruwe": 1.027,
    "main_id": "HD 221087",
    "otype": "Y*O",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Young stellar object",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "HD 221087",
+    "HD221087"
+   ],
+   "common_name": "HD 221087",
+   "n_papers": 0
   },
   {
    "source_id": "1940007629203685760",
@@ -676,11 +804,14 @@
    "ruwe": 1.288,
    "main_id": "IRAS 23353+4704",
    "otype": "*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "IRAS 23353+4704"
+   ],
+   "common_name": "IRAS 23353+4704"
   },
   {
    "source_id": "4315620595459907456",
@@ -691,11 +822,14 @@
    "ruwe": 1.847,
    "main_id": "IRC +10420",
    "otype": "pA*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "IRC +10420"
+   ],
+   "common_name": "IRC +10420"
   },
   {
    "source_id": "5982979264021123968",
@@ -706,11 +840,15 @@
    "ruwe": 12.813,
    "main_id": "HD 330036",
    "otype": "PN",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "HD 330036",
+    "HD330036"
+   ],
+   "common_name": "HD 330036"
   },
   {
    "source_id": "4045698423617983488",
@@ -721,11 +859,15 @@
    "ruwe": 1.095,
    "main_id": "HD 319139",
    "otype": "SB*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "HD 319139",
+    "HD319139"
+   ],
+   "common_name": "HD 319139"
   },
   {
    "source_id": "3237512159786454272",
@@ -736,11 +878,16 @@
    "ruwe": 1.127,
    "main_id": "HD 34700",
    "otype": "Or*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "HD 34700",
+    "HD34700"
+   ],
+   "common_name": "HD 34700",
+   "n_papers": 6
   },
   {
    "source_id": "6729805803970686592",
@@ -751,11 +898,16 @@
    "ruwe": 1.363,
    "main_id": "V* BN CrA",
    "otype": "Y*O",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Young stellar object",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "BN CrA",
+    "BN Coronae Australis"
+   ],
+   "common_name": "BN CrA",
+   "n_papers": 1
   },
   {
    "source_id": "5201179389431267584",
@@ -766,11 +918,16 @@
    "ruwe": 6.196,
    "main_id": "V* CS Cha",
    "otype": "Or*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "CS Cha",
+    "CS Chamaeleontis"
+   ],
+   "common_name": "CS Cha",
+   "n_papers": 9
   },
   {
    "source_id": "4317663655539074688",
@@ -781,11 +938,14 @@
    "ruwe": 3.253,
    "main_id": "IRAS 19422+1438",
    "otype": "pA?",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "IRAS 19422+1438"
+   ],
+   "common_name": "IRAS 19422+1438"
   },
   {
    "source_id": "4148783445520192256",
@@ -796,11 +956,15 @@
    "ruwe": 2.904,
    "main_id": "IRAS 17481-1415",
    "otype": "Or*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "IRAS 17481-1415"
+   ],
+   "common_name": "IRAS 17481-1415",
+   "n_papers": 0
   },
   {
    "source_id": "1831206143283711104",
@@ -811,11 +975,14 @@
    "ruwe": 1.293,
    "main_id": "IRAS 20226+2331",
    "otype": "LP*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "IRAS 20226+2331"
+   ],
+   "common_name": "IRAS 20226+2331"
   },
   {
    "source_id": "5893945588395282304",
@@ -826,11 +993,14 @@
    "ruwe": 1.206,
    "main_id": "CD-53 5736",
    "otype": "pA*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "CD-53 5736"
+   ],
+   "common_name": "CD-53 5736"
   },
   {
    "source_id": "3416747570320423552",
@@ -841,11 +1011,16 @@
    "ruwe": 2.998,
    "main_id": "V* CQ Tau",
    "otype": "Ae*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Herbig Ae/Be star",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "CQ Tau",
+    "CQ Tauri"
+   ],
+   "common_name": "CQ Tau",
+   "n_papers": 21
   },
   {
    "source_id": "5636099047820103424",
@@ -856,11 +1031,15 @@
    "ruwe": 1.195,
    "main_id": "V* BZ Pyx",
    "otype": "pA*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "BZ Pyx",
+    "BZ Pyxidis"
+   ],
+   "common_name": "BZ Pyx"
   },
   {
    "source_id": "433515788197481984",
@@ -871,7 +1050,6 @@
    "ruwe": 1.035,
    "main_id": "",
    "otype": "",
-   "otype_source": "",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
@@ -886,11 +1064,14 @@
    "ruwe": 1.846,
    "main_id": "LEE 333",
    "otype": "C*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "LEE 333"
+   ],
+   "common_name": "LEE 333"
   },
   {
    "source_id": "1979222432974084480",
@@ -901,11 +1082,16 @@
    "ruwe": 11.828,
    "main_id": "V* V645 Cyg",
    "otype": "Ae*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Herbig Ae/Be star",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "V645 Cyg",
+    "V645 Cygni"
+   ],
+   "common_name": "V645 Cyg",
+   "n_papers": 1
   },
   {
    "source_id": "5933514606761839872",
@@ -916,11 +1102,14 @@
    "ruwe": 5.089,
    "main_id": "WRAY 16-221",
    "otype": "PN",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "WRAY 16-221"
+   ],
+   "common_name": "WRAY 16-221"
   },
   {
    "source_id": "4048165418472228480",
@@ -931,11 +1120,14 @@
    "ruwe": 1.469,
    "main_id": "LS 5054",
    "otype": "PN?",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "LS 5054"
+   ],
+   "common_name": "LS 5054"
   },
   {
    "source_id": "5201388292344009984",
@@ -946,11 +1138,16 @@
    "ruwe": 1.225,
    "main_id": "V* SY Cha",
    "otype": "Or*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "SY Cha",
+    "SY Chamaeleontis"
+   ],
+   "common_name": "SY Cha",
+   "n_papers": 8
   },
   {
    "source_id": "3220927405566313216",
@@ -961,11 +1158,16 @@
    "ruwe": 1.33,
    "main_id": "HD 290500",
    "otype": "Or*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "HD 290500",
+    "HD290500"
+   ],
+   "common_name": "HD 290500",
+   "n_papers": 0
   },
   {
    "source_id": "5305961228353470080",
@@ -976,11 +1178,14 @@
    "ruwe": 1.698,
    "main_id": "IRAS 09449-5725",
    "otype": "LP*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "IRAS 09449-5725"
+   ],
+   "common_name": "IRAS 09449-5725"
   },
   {
    "source_id": "5201350015597394944",
@@ -991,11 +1196,16 @@
    "ruwe": 3.623,
    "main_id": "V* WW Cha",
    "otype": "TT*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "T Tauri star",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "WW Cha",
+    "WW Chamaeleontis"
+   ],
+   "common_name": "WW Cha",
+   "n_papers": 4
   },
   {
    "source_id": "5707613169577769600",
@@ -1006,11 +1216,15 @@
    "ruwe": 1.745,
    "main_id": "HD 70379",
    "otype": "pA*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "HD 70379",
+    "HD70379"
+   ],
+   "common_name": "HD 70379"
   },
   {
    "source_id": "6059122810733714432",
@@ -1021,11 +1235,15 @@
    "ruwe": 1.799,
    "main_id": "2MASS J12174750-5943590",
    "otype": "TT*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "T Tauri star",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "2MASS J12174750-5943590"
+   ],
+   "common_name": "2MASS J12174750-5943590",
+   "n_papers": 0
   },
   {
    "source_id": "2006425553228658816",
@@ -1036,11 +1254,15 @@
    "ruwe": 1.258,
    "main_id": "HD 235858",
    "otype": "pA*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "HD 235858",
+    "HD235858"
+   ],
+   "common_name": "HD 235858"
   },
   {
    "source_id": "4201299900429778176",
@@ -1051,11 +1273,14 @@
    "ruwe": 3.582,
    "main_id": "TYC 5713-299-1",
    "otype": "*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "TYC 5713-299-1"
+   ],
+   "common_name": "TYC 5713-299-1"
   },
   {
    "source_id": "3589047952995134720",
@@ -1066,11 +1291,14 @@
    "ruwe": 4.364,
    "main_id": "V* AF Crt",
    "otype": "pA*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "AF Crt"
+   ],
+   "common_name": "AF Crt"
   },
   {
    "source_id": "4136944866387751552",
@@ -1081,11 +1309,14 @@
    "ruwe": 1.145,
    "main_id": "LS IV -15 3",
    "otype": "pA*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "LS IV -15 3"
+   ],
+   "common_name": "LS IV -15 3"
   },
   {
    "source_id": "4104202784495218432",
@@ -1096,11 +1327,14 @@
    "ruwe": 2.381,
    "main_id": "OH 017.1-01.2",
    "otype": "OH*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "OH 017.1-01.2"
+   ],
+   "common_name": "OH 017.1-01.2"
   },
   {
    "source_id": "5828396274235237888",
@@ -1111,11 +1345,14 @@
    "ruwe": 1.197,
    "main_id": "TYC 9042-1767-1",
    "otype": "*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "TYC 9042-1767-1"
+   ],
+   "common_name": "TYC 9042-1767-1"
   },
   {
    "source_id": "3349288614945575680",
@@ -1126,11 +1363,16 @@
    "ruwe": 1.898,
    "main_id": "HD 250550",
    "otype": "Ae*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Herbig Ae/Be star",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "HD 250550",
+    "HD250550"
+   ],
+   "common_name": "HD 250550",
+   "n_papers": 0
   },
   {
    "source_id": "1718447171391422464",
@@ -1141,11 +1383,15 @@
    "ruwe": 1.091,
    "main_id": "HD 115299",
    "otype": "*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "HD 115299",
+    "HD115299"
+   ],
+   "common_name": "HD 115299"
   },
   {
    "source_id": "4116355136764369024",
@@ -1156,11 +1402,14 @@
    "ruwe": 1.275,
    "main_id": "2MASS J17390762-2348113",
    "otype": "LP*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "2MASS J17390762-2348113"
+   ],
+   "common_name": "2MASS J17390762-2348113"
   },
   {
    "source_id": "6719035052475592576",
@@ -1171,11 +1420,16 @@
    "ruwe": 2.111,
    "main_id": "V* V721 CrA",
    "otype": "Or*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "V721 CrA",
+    "V721 Coronae Australis"
+   ],
+   "common_name": "V721 CrA",
+   "n_papers": 1
   },
   {
    "source_id": "1977807155344583552",
@@ -1186,11 +1440,15 @@
    "ruwe": 1.002,
    "main_id": "TYC 3608-2167-1",
    "otype": "Or*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "TYC 3608-2167-1"
+   ],
+   "common_name": "TYC 3608-2167-1",
+   "n_papers": 0
   },
   {
    "source_id": "4104727698224345728",
@@ -1201,11 +1459,14 @@
    "ruwe": 3.145,
    "main_id": "IRAS 18340-1302",
    "otype": "PN?",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "IRAS 18340-1302"
+   ],
+   "common_name": "IRAS 18340-1302"
   },
   {
    "source_id": "2174675983613228032",
@@ -1216,11 +1477,15 @@
    "ruwe": 3.112,
    "main_id": "V* V709 Cyg",
    "otype": "Pu*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "V709 Cyg",
+    "V709 Cygni"
+   ],
+   "common_name": "V709 Cyg"
   },
   {
    "source_id": "144936836795636864",
@@ -1231,7 +1496,6 @@
    "ruwe": 1.247,
    "main_id": "",
    "otype": "",
-   "otype_source": "",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
@@ -1246,7 +1510,6 @@
    "ruwe": 1.19,
    "main_id": "",
    "otype": "",
-   "otype_source": "",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
@@ -1261,7 +1524,6 @@
    "ruwe": 2.231,
    "main_id": "",
    "otype": "",
-   "otype_source": "",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
@@ -1276,11 +1538,15 @@
    "ruwe": 1.838,
    "main_id": "SS73 44",
    "otype": "Ae*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Herbig Ae/Be star",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "SS73 44"
+   ],
+   "common_name": "SS73 44",
+   "n_papers": 0
   },
   {
    "source_id": "151262700852297728",
@@ -1291,7 +1557,6 @@
    "ruwe": 4.378,
    "main_id": "",
    "otype": "",
-   "otype_source": "",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
@@ -1306,11 +1571,16 @@
    "ruwe": 2.335,
    "main_id": "V* GM Cep",
    "otype": "Or*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "GM Cep",
+    "GM Cephei"
+   ],
+   "common_name": "GM Cep",
+   "n_papers": 9
   },
   {
    "source_id": "5360965813670462592",
@@ -1321,7 +1591,6 @@
    "ruwe": 2.133,
    "main_id": "",
    "otype": "",
-   "otype_source": "",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
@@ -1336,11 +1605,14 @@
    "ruwe": 1.056,
    "main_id": "PN Cn 3-1",
    "otype": "PN",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "PN Cn 3-1"
+   ],
+   "common_name": "PN Cn 3-1"
   },
   {
    "source_id": "5859013996583199616",
@@ -1351,11 +1623,14 @@
    "ruwe": 2.666,
    "main_id": "IRAS 13067-6426",
    "otype": "LP?",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "IRAS 13067-6426"
+   ],
+   "common_name": "IRAS 13067-6426"
   },
   {
    "source_id": "5520949222275945728",
@@ -1366,11 +1641,16 @@
    "ruwe": 1.056,
    "main_id": "HD 68695",
    "otype": "Or*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "HD 68695",
+    "HD68695"
+   ],
+   "common_name": "HD 68695",
+   "n_papers": 0
   },
   {
    "source_id": "958875195708496384",
@@ -1381,7 +1661,6 @@
    "ruwe": 3.745,
    "main_id": "",
    "otype": "",
-   "otype_source": "",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
@@ -1396,7 +1675,6 @@
    "ruwe": 1.483,
    "main_id": "",
    "otype": "",
-   "otype_source": "",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
@@ -1411,11 +1689,15 @@
    "ruwe": 1.096,
    "main_id": "V* AU Vul",
    "otype": "pA*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "AU Vul",
+    "AU Vulpeculae"
+   ],
+   "common_name": "AU Vul"
   },
   {
    "source_id": "4105443931337106560",
@@ -1426,11 +1708,14 @@
    "ruwe": 5.174,
    "main_id": "ATO J280.3711-12.8472",
    "otype": "LP*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "ATO J280.3711-12.8472"
+   ],
+   "common_name": "ATO J280.3711-12.8472"
   },
   {
    "source_id": "2168958901098918528",
@@ -1441,11 +1726,15 @@
    "ruwe": 1.414,
    "main_id": "EM* LkHA 120",
    "otype": "Or*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "LkHa 120"
+   ],
+   "common_name": "LkHa 120",
+   "n_papers": 0
   },
   {
    "source_id": "4044109251362185088",
@@ -1456,11 +1745,14 @@
    "ruwe": 1.577,
    "main_id": "IRAS 17574-3053",
    "otype": "*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "IRAS 17574-3053"
+   ],
+   "common_name": "IRAS 17574-3053"
   },
   {
    "source_id": "3017364063330467072",
@@ -1471,11 +1763,16 @@
    "ruwe": 2.398,
    "main_id": "V* V2325 Ori",
    "otype": "Or*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "V2325 Ori",
+    "V2325 Orionis"
+   ],
+   "common_name": "V2325 Ori",
+   "n_papers": 0
   },
   {
    "source_id": "1421976952022347264",
@@ -1486,11 +1783,14 @@
    "ruwe": 6.395,
    "main_id": "V* T Dra",
    "otype": "C*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "T Dra"
+   ],
+   "common_name": "T Dra"
   },
   {
    "source_id": "6050056482664014976",
@@ -1501,11 +1801,15 @@
    "ruwe": 2.123,
    "main_id": "CD-23 12840B",
    "otype": "Or*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "CD-23 12840B"
+   ],
+   "common_name": "CD-23 12840B",
+   "n_papers": 0
   },
   {
    "source_id": "5836666564480769280",
@@ -1516,11 +1820,17 @@
    "ruwe": 3.046,
    "main_id": "[FLG2003] eps Cha 7",
    "otype": "Or*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "epsilon Cha 7",
+    "epsilon Chamaeleontis 7",
+    "eps Cha 7"
+   ],
+   "common_name": "epsilon Cha 7",
+   "n_papers": 0
   },
   {
    "source_id": "6731011315385156224",
@@ -1531,11 +1841,15 @@
    "ruwe": 1.414,
    "main_id": "IRAS 18489-3703",
    "otype": "TT*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "T Tauri star",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "IRAS 18489-3703"
+   ],
+   "common_name": "IRAS 18489-3703",
+   "n_papers": 0
   },
   {
    "source_id": "2001764036252208512",
@@ -1546,11 +1860,14 @@
    "ruwe": 1.028,
    "main_id": "IRAS 22269+5316",
    "otype": "LP?",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "IRAS 22269+5316"
+   ],
+   "common_name": "IRAS 22269+5316"
   },
   {
    "source_id": "3340856533286969600",
@@ -1561,11 +1878,16 @@
    "ruwe": 6.653,
    "main_id": "V* GW Ori",
    "otype": "TT*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "T Tauri star",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "GW Ori",
+    "GW Orionis"
+   ],
+   "common_name": "GW Ori",
+   "n_papers": 13
   },
   {
    "source_id": "2281640494842166528",
@@ -1576,11 +1898,15 @@
    "ruwe": 0.991,
    "main_id": "HD 220615B",
    "otype": "*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "HD 220615B",
+    "HD220615B"
+   ],
+   "common_name": "HD 220615B"
   },
   {
    "source_id": "2129011135399659008",
@@ -1591,11 +1917,14 @@
    "ruwe": 2.816,
    "main_id": "TYC 3560-1074-1",
    "otype": "*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "TYC 3560-1074-1"
+   ],
+   "common_name": "TYC 3560-1074-1"
   },
   {
    "source_id": "5969267426313972224",
@@ -1606,11 +1935,14 @@
    "ruwe": 14.472,
    "main_id": "IRAS 16347-4026",
    "otype": "AB?",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "IRAS 16347-4026"
+   ],
+   "common_name": "IRAS 16347-4026"
   },
   {
    "source_id": "3373611117822105472",
@@ -1621,11 +1953,15 @@
    "ruwe": 1.316,
    "main_id": "EM* LkHA 209",
    "otype": "TT*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "T Tauri star",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "LkHa 209"
+   ],
+   "common_name": "LkHa 209",
+   "n_papers": 0
   },
   {
    "source_id": "5237215367676211072",
@@ -1636,11 +1972,15 @@
    "ruwe": 1.882,
    "main_id": "WRAY 15-813",
    "otype": "TT*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "T Tauri star",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "WRAY 15-813"
+   ],
+   "common_name": "WRAY 15-813",
+   "n_papers": 0
   },
   {
    "source_id": "6079490168425944448",
@@ -1651,11 +1991,15 @@
    "ruwe": 1.044,
    "main_id": "HD 111520",
    "otype": "Or*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "Edge-on debris disk (SIMBAD otype Or*)",
    "debris": "Edge-on debris disk",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "HD 111520",
+    "HD111520"
+   ],
+   "common_name": "HD 111520"
   },
   {
    "source_id": "6248832413846579840",
@@ -1666,11 +2010,15 @@
    "ruwe": 2.025,
    "main_id": "2MASS J16064794-1841437",
    "otype": "Or*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "2MASS J16064794-1841437"
+   ],
+   "common_name": "2MASS J16064794-1841437",
+   "n_papers": 0
   },
   {
    "source_id": "4172337943816530432",
@@ -1681,11 +2029,14 @@
    "ruwe": 5.791,
    "main_id": "SS 336",
    "otype": "pA?",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "SS 336"
+   ],
+   "common_name": "SS 336"
   },
   {
    "source_id": "5864468055290145792",
@@ -1696,11 +2047,14 @@
    "ruwe": null,
    "main_id": "Hen 3-938",
    "otype": "s*b",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "Hen 3-938"
+   ],
+   "common_name": "Hen 3-938"
   },
   {
    "source_id": "148449913884294528",
@@ -1711,7 +2065,6 @@
    "ruwe": 2.404,
    "main_id": "",
    "otype": "",
-   "otype_source": "",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
@@ -1726,11 +2079,15 @@
    "ruwe": 1.285,
    "main_id": "EM* MWC 300",
    "otype": "Ae*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Herbig Ae/Be star",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "MWC 300"
+   ],
+   "common_name": "MWC 300",
+   "n_papers": 2
   },
   {
    "source_id": "3086522245196118400",
@@ -1741,11 +2098,15 @@
    "ruwe": 3.467,
    "main_id": "V* AI CMi",
    "otype": "pA*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "AI CMi",
+    "AI Canis Minoris"
+   ],
+   "common_name": "AI CMi"
   },
   {
    "source_id": "5519958046904775552",
@@ -1756,11 +2117,14 @@
    "ruwe": 1.012,
    "main_id": "TYC 8149-188-1",
    "otype": "*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "TYC 8149-188-1"
+   ],
+   "common_name": "TYC 8149-188-1"
   },
   {
    "source_id": "2931060543803390336",
@@ -1771,7 +2135,6 @@
    "ruwe": 1.678,
    "main_id": "",
    "otype": "",
-   "otype_source": "",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
@@ -1786,11 +2149,14 @@
    "ruwe": 2.551,
    "main_id": "PN Me 1-1",
    "otype": "PN",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "PN Me 1-1"
+   ],
+   "common_name": "PN Me 1-1"
   },
   {
    "source_id": "6245582772869338368",
@@ -1801,11 +2167,16 @@
    "ruwe": 1.225,
    "main_id": "V* V1098 Sco",
    "otype": "TT*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "T Tauri star",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "V1098 Sco",
+    "V1098 Scorpii"
+   ],
+   "common_name": "V1098 Sco",
+   "n_papers": 1
   },
   {
    "source_id": "2068391795183876352",
@@ -1816,11 +2187,15 @@
    "ruwe": 2.929,
    "main_id": "Cl* NGC 6910 SIC 6",
    "otype": "Y*O",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Young stellar object",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "NGC 6910 SIC 6"
+   ],
+   "common_name": "NGC 6910 SIC 6",
+   "n_papers": 0
   },
   {
    "source_id": "3289902690554574464",
@@ -1831,11 +2206,15 @@
    "ruwe": 1.052,
    "main_id": "HD 32297",
    "otype": "*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "Edge-on debris disk",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "HD 32297",
+    "HD32297"
+   ],
+   "common_name": "HD 32297"
   },
   {
    "source_id": "4512807594894454912",
@@ -1846,11 +2225,16 @@
    "ruwe": 1.26,
    "main_id": "HD 179218",
    "otype": "Ae*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Herbig Ae/Be star",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "HD 179218",
+    "HD179218"
+   ],
+   "common_name": "HD 179218",
+   "n_papers": 6
   },
   {
    "source_id": "5253002808461375232",
@@ -1861,11 +2245,14 @@
    "ruwe": 1.138,
    "main_id": "IRAS 10171-6205",
    "otype": "C*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "IRAS 10171-6205"
+   ],
+   "common_name": "IRAS 10171-6205"
   },
   {
    "source_id": "4090158894279595904",
@@ -1876,11 +2263,14 @@
    "ruwe": 2.892,
    "main_id": "2MASS J18271988-2202526",
    "otype": "LP?",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "2MASS J18271988-2202526"
+   ],
+   "common_name": "2MASS J18271988-2202526"
   },
   {
    "source_id": "5201199348142249216",
@@ -1891,11 +2281,16 @@
    "ruwe": 2.052,
    "main_id": "V* SZ Cha",
    "otype": "Or*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "SZ Cha",
+    "SZ Chamaeleontis"
+   ],
+   "common_name": "SZ Cha",
+   "n_papers": 4
   },
   {
    "source_id": "3222263312193940096",
@@ -1906,11 +2301,16 @@
    "ruwe": 1.138,
    "main_id": "HD 287841",
    "otype": "Y*O",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Young stellar object",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "HD 287841",
+    "HD287841"
+   ],
+   "common_name": "HD 287841",
+   "n_papers": 0
   },
   {
    "source_id": "157010573981545344",
@@ -1921,7 +2321,6 @@
    "ruwe": 1.536,
    "main_id": "",
    "otype": "",
-   "otype_source": "",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
@@ -1936,11 +2335,15 @@
    "ruwe": 1.246,
    "main_id": "CPD-40 2663",
    "otype": "Or*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "CPD-40 2663"
+   ],
+   "common_name": "CPD-40 2663",
+   "n_papers": 0
   },
   {
    "source_id": "4162959693758887424",
@@ -1951,11 +2354,15 @@
    "ruwe": 1.125,
    "main_id": "V* V340 Ser",
    "otype": "RV*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "V340 Ser",
+    "V340 Serpentis"
+   ],
+   "common_name": "V340 Ser"
   },
   {
    "source_id": "427000155316002048",
@@ -1966,7 +2373,6 @@
    "ruwe": 1.351,
    "main_id": "",
    "otype": "",
-   "otype_source": "",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
@@ -1981,11 +2387,14 @@
    "ruwe": 1.003,
    "main_id": "WRAY 15-222",
    "otype": "EB*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "WRAY 15-222"
+   ],
+   "common_name": "WRAY 15-222"
   },
   {
    "source_id": "4067977248006532864",
@@ -1996,11 +2405,14 @@
    "ruwe": 2.677,
    "main_id": "IRAS 17389-2504",
    "otype": "AB?",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "IRAS 17389-2504"
+   ],
+   "common_name": "IRAS 17389-2504"
   },
   {
    "source_id": "5996319634267525888",
@@ -2011,11 +2423,14 @@
    "ruwe": 2.451,
    "main_id": "UCAC4 249-081616",
    "otype": "cC*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "UCAC4 249-081616"
+   ],
+   "common_name": "UCAC4 249-081616"
   },
   {
    "source_id": "4098681930454809216",
@@ -2026,11 +2441,14 @@
    "ruwe": 1.79,
    "main_id": "IRAS 18385-1800",
    "otype": "LP?",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "IRAS 18385-1800"
+   ],
+   "common_name": "IRAS 18385-1800"
   },
   {
    "source_id": "6084869868362934144",
@@ -2041,11 +2459,14 @@
    "ruwe": 6.362,
    "main_id": "CD-48 7859",
    "otype": "Be*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "CD-48 7859"
+   ],
+   "common_name": "CD-48 7859"
   },
   {
    "source_id": "5593758504305940608",
@@ -2056,11 +2477,14 @@
    "ruwe": 1.283,
    "main_id": "TYC 7127-1302-1",
    "otype": "*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "TYC 7127-1302-1"
+   ],
+   "common_name": "TYC 7127-1302-1"
   },
   {
    "source_id": "5824126771840487936",
@@ -2071,11 +2495,14 @@
    "ruwe": 6.801,
    "main_id": "IRAS 15210-6554",
    "otype": "pA*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "IRAS 15210-6554"
+   ],
+   "common_name": "IRAS 15210-6554"
   },
   {
    "source_id": "3355088366983728128",
@@ -2086,11 +2513,15 @@
    "ruwe": 1.957,
    "main_id": "HD 51585",
    "otype": "pA?",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "HD 51585",
+    "HD51585"
+   ],
+   "common_name": "HD 51585"
   },
   {
    "source_id": "6052943383583066880",
@@ -2101,11 +2532,15 @@
    "ruwe": 1.388,
    "main_id": "WRAY 15-934",
    "otype": "TT*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "T Tauri star",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "WRAY 15-934"
+   ],
+   "common_name": "WRAY 15-934",
+   "n_papers": 0
   },
   {
    "source_id": "430707601141581952",
@@ -2116,7 +2551,6 @@
    "ruwe": 1.811,
    "main_id": "",
    "otype": "",
-   "otype_source": "",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
@@ -2131,11 +2565,15 @@
    "ruwe": 1.019,
    "main_id": "HD 268835",
    "otype": "s*b",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "HD 268835",
+    "HD268835"
+   ],
+   "common_name": "HD 268835"
   },
   {
    "source_id": "6731210258265107584",
@@ -2146,11 +2584,17 @@
    "ruwe": 3.867,
    "main_id": "V* S CrA B",
    "otype": "Y*O",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Young stellar object",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "S CrA B",
+    "S Coronae Australis B",
+    "S CrA"
+   ],
+   "common_name": "S CrA B",
+   "n_papers": 15
   },
   {
    "source_id": "5928675582979093376",
@@ -2161,11 +2605,15 @@
    "ruwe": 9.501,
    "main_id": "HD 149427",
    "otype": "PN",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "HD 149427",
+    "HD149427"
+   ],
+   "common_name": "HD 149427"
   },
   {
    "source_id": "2637661878876647168",
@@ -2176,11 +2624,14 @@
    "ruwe": 5.88,
    "main_id": "V* BP Psc",
    "otype": "pA?",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "BP Psc"
+   ],
+   "common_name": "BP Psc"
   },
   {
    "source_id": "5995177933191206016",
@@ -2191,11 +2642,16 @@
    "ruwe": 1.5,
    "main_id": "V* MY Lup",
    "otype": "TT*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "T Tauri star",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "MY Lup",
+    "MY Lupi"
+   ],
+   "common_name": "MY Lup",
+   "n_papers": 4
   },
   {
    "source_id": "5998929432518634880",
@@ -2206,11 +2662,14 @@
    "ruwe": 1.315,
    "main_id": "IRAS 15220-4636",
    "otype": "LP*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "IRAS 15220-4636"
+   ],
+   "common_name": "IRAS 15220-4636"
   },
   {
    "source_id": "5822458022416453120",
@@ -2221,11 +2680,15 @@
    "ruwe": 1.032,
    "main_id": "HD 141969",
    "otype": "PN",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "HD 141969",
+    "HD141969"
+   ],
+   "common_name": "HD 141969"
   },
   {
    "source_id": "5544432522903057152",
@@ -2236,11 +2699,15 @@
    "ruwe": 8.794,
    "main_id": "V* AR Pup",
    "otype": "pA*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "AR Pup",
+    "AR Puppis"
+   ],
+   "common_name": "AR Pup"
   },
   {
    "source_id": "5498909546046688256",
@@ -2251,11 +2718,14 @@
    "ruwe": 1.033,
    "main_id": "CPD-57 937",
    "otype": "*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "CPD-57 937"
+   ],
+   "common_name": "CPD-57 937"
   },
   {
    "source_id": "4252449701157768960",
@@ -2266,11 +2736,14 @@
    "ruwe": 1.757,
    "main_id": "IRAS 18489-0629",
    "otype": "PN?",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "IRAS 18489-0629"
+   ],
+   "common_name": "IRAS 18489-0629"
   },
   {
    "source_id": "180587431880717056",
@@ -2281,7 +2754,6 @@
    "ruwe": 1.269,
    "main_id": "",
    "otype": "",
-   "otype_source": "",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
@@ -2296,11 +2768,14 @@
    "ruwe": 1.153,
    "main_id": "IRAS 11387-6113",
    "otype": "pA*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "IRAS 11387-6113"
+   ],
+   "common_name": "IRAS 11387-6113"
   },
   {
    "source_id": "818084995217230592",
@@ -2311,7 +2786,6 @@
    "ruwe": 1.39,
    "main_id": "",
    "otype": "",
-   "otype_source": "",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
@@ -2326,11 +2800,16 @@
    "ruwe": 1.425,
    "main_id": "V* LR Cyg",
    "otype": "Or*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "LR Cyg",
+    "LR Cygni"
+   ],
+   "common_name": "LR Cyg",
+   "n_papers": 0
   },
   {
    "source_id": "3014768112068651648",
@@ -2341,11 +2820,14 @@
    "ruwe": 1.01,
    "main_id": "TYC 5333-2125-1",
    "otype": "*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "TYC 5333-2125-1"
+   ],
+   "common_name": "TYC 5333-2125-1"
   },
   {
    "source_id": "4152599133132654720",
@@ -2356,11 +2838,15 @@
    "ruwe": 1.092,
    "main_id": "V* RY Sct",
    "otype": "Be*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "RY Sct",
+    "RY Scuti"
+   ],
+   "common_name": "RY Sct"
   },
   {
    "source_id": "6028111016549751424",
@@ -2371,11 +2857,14 @@
    "ruwe": 1.226,
    "main_id": "IRAS 17017-3208",
    "otype": "PN?",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "IRAS 17017-3208"
+   ],
+   "common_name": "IRAS 17017-3208"
   },
   {
    "source_id": "1829139027066224640",
@@ -2386,11 +2875,15 @@
    "ruwe": 1.414,
    "main_id": "V* PU Vul",
    "otype": "Sy*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "PU Vul",
+    "PU Vulpeculae"
+   ],
+   "common_name": "PU Vul"
   },
   {
    "source_id": "4099619470274753408",
@@ -2401,11 +2894,14 @@
    "ruwe": 1.531,
    "main_id": "LS 5112",
    "otype": "pA*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "LS 5112"
+   ],
+   "common_name": "LS 5112"
   },
   {
    "source_id": "2162640694986420480",
@@ -2416,11 +2912,15 @@
    "ruwe": 3.361,
    "main_id": "V* V524 Cyg",
    "otype": "LP*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "V524 Cyg",
+    "V524 Cygni"
+   ],
+   "common_name": "V524 Cyg"
   },
   {
    "source_id": "4128590918794710272",
@@ -2431,11 +2931,14 @@
    "ruwe": 1.373,
    "main_id": "BD-18 4436",
    "otype": "pA*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "BD-18 4436"
+   ],
+   "common_name": "BD-18 4436"
   },
   {
    "source_id": "5668874905325843456",
@@ -2446,11 +2949,14 @@
    "ruwe": 0.862,
    "main_id": "NGC 3242",
    "otype": "PN",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "NGC 3242"
+   ],
+   "common_name": "NGC 3242"
   },
   {
    "source_id": "3014390365402220544",
@@ -2461,11 +2967,16 @@
    "ruwe": 1.245,
    "main_id": "V* V1366 Ori",
    "otype": "Ae*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Herbig Ae/Be star",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "V1366 Ori",
+    "V1366 Orionis"
+   ],
+   "common_name": "V1366 Ori",
+   "n_papers": 2
   },
   {
    "source_id": "6076326701687231872",
@@ -2476,11 +2987,14 @@
    "ruwe": 3.193,
    "main_id": "CD-53 4543",
    "otype": "pA*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "CD-53 4543"
+   ],
+   "common_name": "CD-53 4543"
   },
   {
    "source_id": "5263677657578479488",
@@ -2491,11 +3005,14 @@
    "ruwe": 3.517,
    "main_id": "V* R Vol",
    "otype": "C*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "R Vol"
+   ],
+   "common_name": "R Vol"
   },
   {
    "source_id": "3017347673735214592",
@@ -2506,11 +3023,16 @@
    "ruwe": 1.198,
    "main_id": "V* T Ori",
    "otype": "Ae*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Herbig Ae/Be star",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "T Ori",
+    "T Orionis"
+   ],
+   "common_name": "T Ori",
+   "n_papers": 2
   },
   {
    "source_id": "5954845299752554240",
@@ -2521,11 +3043,14 @@
    "ruwe": 3.241,
    "main_id": "[M81] I-588",
    "otype": "Em*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "I-588"
+   ],
+   "common_name": "I-588"
   },
   {
    "source_id": "5831295999979910656",
@@ -2536,11 +3061,14 @@
    "ruwe": 1.287,
    "main_id": "CD-59 6142",
    "otype": "pA*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "CD-59 6142"
+   ],
+   "common_name": "CD-59 6142"
   },
   {
    "source_id": "4093689116883710592",
@@ -2551,11 +3079,14 @@
    "ruwe": 3.567,
    "main_id": "EM* MWC 939",
    "otype": "pA*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "MWC 939"
+   ],
+   "common_name": "MWC 939"
   },
   {
    "source_id": "5870113880062711552",
@@ -2566,11 +3097,14 @@
    "ruwe": 10.992,
    "main_id": "IRAS 13313-5838",
    "otype": "pA*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "IRAS 13313-5838"
+   ],
+   "common_name": "IRAS 13313-5838"
   },
   {
    "source_id": "5343168568718268800",
@@ -2581,11 +3115,15 @@
    "ruwe": 1.128,
    "main_id": "HD 101584",
    "otype": "pA*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "HD 101584",
+    "HD101584"
+   ],
+   "common_name": "HD 101584"
   },
   {
    "source_id": "5861787965707297920",
@@ -2596,11 +3134,14 @@
    "ruwe": 1.26,
    "main_id": "IRAS 12400-6458",
    "otype": "*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "IRAS 12400-6458"
+   ],
+   "common_name": "IRAS 12400-6458"
   },
   {
    "source_id": "2005246464463628800",
@@ -2611,11 +3152,14 @@
    "ruwe": 1.509,
    "main_id": "EM* GGR 44",
    "otype": "pA*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "GGR 44"
+   ],
+   "common_name": "GGR 44"
   },
   {
    "source_id": "5327362126977834880",
@@ -2626,11 +3170,14 @@
    "ruwe": 1.87,
    "main_id": "TYC 8166-659-1",
    "otype": "*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "TYC 8166-659-1"
+   ],
+   "common_name": "TYC 8166-659-1"
   },
   {
    "source_id": "513671461473684352",
@@ -2641,7 +3188,6 @@
    "ruwe": 3.027,
    "main_id": "",
    "otype": "",
-   "otype_source": "",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
@@ -2656,11 +3202,14 @@
    "ruwe": 1.087,
    "main_id": "EM* StHA 62",
    "otype": "PN",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "StHA 62"
+   ],
+   "common_name": "StHA 62"
   },
   {
    "source_id": "6028075282429698176",
@@ -2671,11 +3220,14 @@
    "ruwe": 2.006,
    "main_id": "IRAS 17007-3229",
    "otype": "PN?",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "IRAS 17007-3229"
+   ],
+   "common_name": "IRAS 17007-3229"
   },
   {
    "source_id": "1958757291756223104",
@@ -2686,11 +3238,15 @@
    "ruwe": 1.63,
    "main_id": "V* V448 Lac",
    "otype": "pA*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "V448 Lac",
+    "V448 Lacertae"
+   ],
+   "common_name": "V448 Lac"
   },
   {
    "source_id": "5980312153712901888",
@@ -2701,7 +3257,6 @@
    "ruwe": 2.598,
    "main_id": "",
    "otype": "",
-   "otype_source": "",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
@@ -2716,11 +3271,15 @@
    "ruwe": 1.787,
    "main_id": "WRAY 15-488",
    "otype": "TT*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "T Tauri star",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "WRAY 15-488"
+   ],
+   "common_name": "WRAY 15-488",
+   "n_papers": 0
   },
   {
    "source_id": "3219190589510786176",
@@ -2731,11 +3290,16 @@
    "ruwe": 1.453,
    "main_id": "V* V351 Ori",
    "otype": "Ae*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Herbig Ae/Be star",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "V351 Ori",
+    "V351 Orionis"
+   ],
+   "common_name": "V351 Ori",
+   "n_papers": 2
   },
   {
    "source_id": "4114949479866709376",
@@ -2746,11 +3310,14 @@
    "ruwe": 1.05,
    "main_id": "TYC 6245-289-1",
    "otype": "*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "TYC 6245-289-1"
+   ],
+   "common_name": "TYC 6245-289-1"
   },
   {
    "source_id": "1217707925171095040",
@@ -2761,11 +3328,14 @@
    "ruwe": 30.592,
    "main_id": "LSPM J1547+2241",
    "otype": "PM*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "LSPM J1547+2241"
+   ],
+   "common_name": "LSPM J1547+2241"
   },
   {
    "source_id": "6050218523189626624",
@@ -2776,11 +3346,16 @@
    "ruwe": 2.954,
    "main_id": "V* V935 Sco",
    "otype": "Or*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "V935 Sco",
+    "V935 Scorpii"
+   ],
+   "common_name": "V935 Sco",
+   "n_papers": 1
   },
   {
    "source_id": "3017360799155290368",
@@ -2791,11 +3366,16 @@
    "ruwe": null,
    "main_id": "* tet02 Ori C",
    "otype": "Or*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "theta2 Ori C",
+    "theta2 Orionis C"
+   ],
+   "common_name": "theta2 Ori C",
+   "n_papers": 0
   },
   {
    "source_id": "4049298774447239424",
@@ -2806,11 +3386,14 @@
    "ruwe": 1.116,
    "main_id": "IRAS 18079-3003",
    "otype": "PN?",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "IRAS 18079-3003"
+   ],
+   "common_name": "IRAS 18079-3003"
   },
   {
    "source_id": "1869422453048750336",
@@ -2821,11 +3404,14 @@
    "ruwe": 1.047,
    "main_id": "LS II +34 26",
    "otype": "PN",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "LS II +34 26"
+   ],
+   "common_name": "LS II +34 26"
   },
   {
    "source_id": "3019769863480179968",
@@ -2836,11 +3422,14 @@
    "ruwe": 1.125,
    "main_id": "UCAC4 418-012824",
    "otype": "*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "UCAC4 418-012824"
+   ],
+   "common_name": "UCAC4 418-012824"
   },
   {
    "source_id": "6010021718115003136",
@@ -2851,11 +3440,14 @@
    "ruwe": 4.053,
    "main_id": "TYC 7340-565-1",
    "otype": "*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "TYC 7340-565-1"
+   ],
+   "common_name": "TYC 7340-565-1"
   },
   {
    "source_id": "5401795662560500352",
@@ -2866,11 +3458,16 @@
    "ruwe": 1.148,
    "main_id": "V* TW Hya",
    "otype": "TT*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "T Tauri star",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "TW Hya",
+    "TW Hydrae"
+   ],
+   "common_name": "TW Hya",
+   "n_papers": 228
   },
   {
    "source_id": "2272250631180311296",
@@ -2881,11 +3478,14 @@
    "ruwe": 1.235,
    "main_id": "TYC 4466-933-1",
    "otype": "*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "TYC 4466-933-1"
+   ],
+   "common_name": "TYC 4466-933-1"
   },
   {
    "source_id": "1961583895634027008",
@@ -2896,11 +3496,15 @@
    "ruwe": 1.192,
    "main_id": "V* RS Lac",
    "otype": "LP*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "RS Lac",
+    "RS Lacertae"
+   ],
+   "common_name": "RS Lac"
   },
   {
    "source_id": "4706535084055981568",
@@ -2911,11 +3515,14 @@
    "ruwe": 1.085,
    "main_id": "TYC 8846-197-1",
    "otype": "*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "TYC 8846-197-1"
+   ],
+   "common_name": "TYC 8846-197-1"
   },
   {
    "source_id": "3217599832408459136",
@@ -2926,11 +3533,15 @@
    "ruwe": 1.682,
    "main_id": "EM* StHA 47",
    "otype": "TT*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "T Tauri star",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "StHA 47"
+   ],
+   "common_name": "StHA 47",
+   "n_papers": 0
   },
   {
    "source_id": "5869845594859880064",
@@ -2941,11 +3552,14 @@
    "ruwe": 3.106,
    "main_id": "IRAS 13203-5917",
    "otype": "pA*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "IRAS 13203-5917"
+   ],
+   "common_name": "IRAS 13203-5917"
   },
   {
    "source_id": "5835842751094231808",
@@ -2956,11 +3570,14 @@
    "ruwe": 2.553,
    "main_id": "IRAS 15482-5741",
    "otype": "pA?",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "IRAS 15482-5741"
+   ],
+   "common_name": "IRAS 15482-5741"
   },
   {
    "source_id": "2013665837300984064",
@@ -2971,11 +3588,14 @@
    "ruwe": 1.072,
    "main_id": "Gaia DR3 2013665837300984064",
    "otype": "*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "Gaia DR3 2013665837300984064"
+   ],
+   "common_name": "Gaia DR3 2013665837300984064"
   },
   {
    "source_id": "3017364059023817600",
@@ -2986,11 +3606,16 @@
    "ruwe": 4.872,
    "main_id": "V* V2299 Ori",
    "otype": "Or*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "V2299 Ori",
+    "V2299 Orionis"
+   ],
+   "common_name": "V2299 Ori",
+   "n_papers": 0
   },
   {
    "source_id": "48192969034959232",
@@ -3001,7 +3626,6 @@
    "ruwe": 2.024,
    "main_id": "",
    "otype": "",
-   "otype_source": "",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
@@ -3016,11 +3640,18 @@
    "ruwe": 1.352,
    "main_id": "V* UX Tau A",
    "otype": "TT*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "T Tauri star",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "UX Tau A",
+    "UX Tau",
+    "UX Tauri A",
+    "UX Tauri"
+   ],
+   "common_name": "UX Tau A",
+   "n_papers": 11
   },
   {
    "source_id": "6070128028770373888",
@@ -3031,11 +3662,14 @@
    "ruwe": 1.387,
    "main_id": "SOPS IV a-266",
    "otype": "pA*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "SOPS IV a-266"
+   ],
+   "common_name": "SOPS IV a-266"
   },
   {
    "source_id": "3336373549503587200",
@@ -3046,11 +3680,14 @@
    "ruwe": 1.045,
    "main_id": "TYC 718-1107-1",
    "otype": "*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "TYC 718-1107-1"
+   ],
+   "common_name": "TYC 718-1107-1"
   },
   {
    "source_id": "5199981334076455680",
@@ -3061,11 +3698,16 @@
    "ruwe": 2.614,
    "main_id": "V* T Cha",
    "otype": "Or*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "T Cha",
+    "T Chamaeleontis"
+   ],
+   "common_name": "T Cha",
+   "n_papers": 27
   },
   {
    "source_id": "5860803662284763392",
@@ -3076,11 +3718,15 @@
    "ruwe": 0.978,
    "main_id": "ASAS J121206-6554.9",
    "otype": "Or*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "ASAS J121206-6554.9"
+   ],
+   "common_name": "ASAS J121206-6554.9",
+   "n_papers": 0
   },
   {
    "source_id": "5943637844655784448",
@@ -3091,11 +3737,14 @@
    "ruwe": 1.02,
    "main_id": "IRAS 16297-4604",
    "otype": "SB*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "IRAS 16297-4604"
+   ],
+   "common_name": "IRAS 16297-4604"
   },
   {
    "source_id": "2033763428091006720",
@@ -3106,11 +3755,15 @@
    "ruwe": 1.517,
    "main_id": "HD 331319",
    "otype": "pA*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "HD 331319",
+    "HD331319"
+   ],
+   "common_name": "HD 331319"
   },
   {
    "source_id": "2162235662383047040",
@@ -3121,11 +3774,15 @@
    "ruwe": 1.266,
    "main_id": "EM* LkHA 190",
    "otype": "Or*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "LkHa 190"
+   ],
+   "common_name": "LkHa 190",
+   "n_papers": 0
   },
   {
    "source_id": "5201226389256838528",
@@ -3136,11 +3793,15 @@
    "ruwe": 1.032,
    "main_id": "Hen 3-545",
    "otype": "Or*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "Hen 3-545"
+   ],
+   "common_name": "Hen 3-545",
+   "n_papers": 0
   },
   {
    "source_id": "5849958457554834304",
@@ -3151,11 +3812,14 @@
    "ruwe": 1.867,
    "main_id": "CPD-64 2939",
    "otype": "pA*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "CPD-64 2939"
+   ],
+   "common_name": "CPD-64 2939"
   },
   {
    "source_id": "4579182637944779264",
@@ -3166,11 +3830,15 @@
    "ruwe": 2.854,
    "main_id": "HD 341617",
    "otype": "pA*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "HD 341617",
+    "HD341617"
+   ],
+   "common_name": "HD 341617"
   },
   {
    "source_id": "2066940886514158848",
@@ -3181,11 +3849,15 @@
    "ruwe": 1.25,
    "main_id": "EM* AS 441",
    "otype": "Ae*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Herbig Ae/Be star",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "AS 441"
+   ],
+   "common_name": "AS 441",
+   "n_papers": 0
   },
   {
    "source_id": "2931756259785199744",
@@ -3196,11 +3868,15 @@
    "ruwe": 2.857,
    "main_id": "SS 103",
    "otype": "Ae*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Herbig Ae/Be star",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "SS 103"
+   ],
+   "common_name": "SS 103",
+   "n_papers": 0
   },
   {
    "source_id": "6026826447672231680",
@@ -3211,11 +3887,15 @@
    "ruwe": 1.059,
    "main_id": "V* V1280 Sco",
    "otype": "No*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "V1280 Sco",
+    "V1280 Scorpii"
+   ],
+   "common_name": "V1280 Sco"
   },
   {
    "source_id": "6244295760151546624",
@@ -3226,11 +3906,15 @@
    "ruwe": 1.354,
    "main_id": "HD 146897",
    "otype": "*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "Debris disk",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "HD 146897",
+    "HD146897"
+   ],
+   "common_name": "HD 146897"
   },
   {
    "source_id": "3388902129107252992",
@@ -3241,11 +3925,14 @@
    "ruwe": 3.092,
    "main_id": "IRAS 05113+1347",
    "otype": "pA*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "IRAS 05113+1347"
+   ],
+   "common_name": "IRAS 05113+1347"
   },
   {
    "source_id": "6079563212927574528",
@@ -3256,11 +3943,14 @@
    "ruwe": 1.455,
    "main_id": "IRAS 12481-4903",
    "otype": "PN?",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "IRAS 12481-4903"
+   ],
+   "common_name": "IRAS 12481-4903"
   },
   {
    "source_id": "2075897336442264832",
@@ -3271,7 +3961,6 @@
    "ruwe": 1.089,
    "main_id": "",
    "otype": "",
-   "otype_source": "",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
@@ -3286,11 +3975,14 @@
    "ruwe": 1.759,
    "main_id": "IRAS 13110-6629",
    "otype": "pA*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "IRAS 13110-6629"
+   ],
+   "common_name": "IRAS 13110-6629"
   },
   {
    "source_id": "255225480926107392",
@@ -3301,7 +3993,6 @@
    "ruwe": 1.075,
    "main_id": "",
    "otype": "",
-   "otype_source": "",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
@@ -3316,11 +4007,14 @@
    "ruwe": 7.971,
    "main_id": "CD-27 11501A",
    "otype": "Em*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "CD-27 11501A"
+   ],
+   "common_name": "CD-27 11501A"
   },
   {
    "source_id": "5710832848862770432",
@@ -3331,11 +4025,14 @@
    "ruwe": 1.13,
    "main_id": "ATO J118.5884-23.0198",
    "otype": "LP?",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "ATO J118.5884-23.0198"
+   ],
+   "common_name": "ATO J118.5884-23.0198"
   },
   {
    "source_id": "4043047642896333440",
@@ -3346,11 +4043,14 @@
    "ruwe": 1.85,
    "main_id": "IRAS 18020-3207",
    "otype": "PN?",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "IRAS 18020-3207"
+   ],
+   "common_name": "IRAS 18020-3207"
   },
   {
    "source_id": "6243839046209540864",
@@ -3361,11 +4061,15 @@
    "ruwe": 1.378,
    "main_id": "TYC 6213-1122-1",
    "otype": "Or*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "TYC 6213-1122-1"
+   ],
+   "common_name": "TYC 6213-1122-1",
+   "n_papers": 0
   },
   {
    "source_id": "4043110207604376960",
@@ -3376,7 +4080,6 @@
    "ruwe": 1.11,
    "main_id": "",
    "otype": "",
-   "otype_source": "",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
@@ -3391,11 +4094,14 @@
    "ruwe": 1.07,
    "main_id": "TYC 1612-780-1",
    "otype": "*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "TYC 1612-780-1"
+   ],
+   "common_name": "TYC 1612-780-1"
   },
   {
    "source_id": "2270057483439969408",
@@ -3406,11 +4112,14 @@
    "ruwe": 1.182,
    "main_id": "UCAC4 791-034828",
    "otype": "SB*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "UCAC4 791-034828"
+   ],
+   "common_name": "UCAC4 791-034828"
   },
   {
    "source_id": "4316414168016282624",
@@ -3421,11 +4130,15 @@
    "ruwe": 1.965,
    "main_id": "V* V1137 Aql",
    "otype": "s*r",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "V1137 Aql",
+    "V1137 Aquilae"
+   ],
+   "common_name": "V1137 Aql"
   },
   {
    "source_id": "4043901443659288448",
@@ -3436,11 +4149,14 @@
    "ruwe": 2.181,
    "main_id": "IRAS 17579-3121",
    "otype": "pA*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "IRAS 17579-3121"
+   ],
+   "common_name": "IRAS 17579-3121"
   },
   {
    "source_id": "2067727788940487424",
@@ -3451,11 +4167,16 @@
    "ruwe": 2.538,
    "main_id": "EM* MWC 349A",
    "otype": "Or*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "MWC 349A",
+    "MWC 349"
+   ],
+   "common_name": "MWC 349A",
+   "n_papers": 8
   },
   {
    "source_id": "57983334103928960",
@@ -3466,7 +4187,6 @@
    "ruwe": 1.374,
    "main_id": "",
    "otype": "",
-   "otype_source": "",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
@@ -3481,11 +4201,15 @@
    "ruwe": 1.073,
    "main_id": "THA 15-12",
    "otype": "Or*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "THA 15-12"
+   ],
+   "common_name": "THA 15-12",
+   "n_papers": 0
   },
   {
    "source_id": "527956488340229632",
@@ -3496,7 +4220,6 @@
    "ruwe": 69.065,
    "main_id": "",
    "otype": "",
-   "otype_source": "",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
@@ -3511,11 +4234,16 @@
    "ruwe": 2.513,
    "main_id": "V* RY Lup",
    "otype": "Or*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "RY Lup",
+    "RY Lupi"
+   ],
+   "common_name": "RY Lup",
+   "n_papers": 7
   },
   {
    "source_id": "6038520956430662144",
@@ -3526,11 +4254,11 @@
    "ruwe": 1.439,
    "main_id": "[M81] I-497",
    "otype": "Or*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": []
   },
   {
    "source_id": "3240291969995693440",
@@ -3541,11 +4269,15 @@
    "ruwe": 1.575,
    "main_id": "IRAS 04585+0628",
    "otype": "Y*O",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Young stellar object",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "IRAS 04585+0628"
+   ],
+   "common_name": "IRAS 04585+0628",
+   "n_papers": 0
   },
   {
    "source_id": "2999967452909563136",
@@ -3556,11 +4288,15 @@
    "ruwe": 1.69,
    "main_id": "HD 45677",
    "otype": "Be*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "HD 45677",
+    "HD45677"
+   ],
+   "common_name": "HD 45677"
   },
   {
    "source_id": "3014890093437477120",
@@ -3571,11 +4307,15 @@
    "ruwe": 2.142,
    "main_id": "BD-08 1115",
    "otype": "TT*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "T Tauri star",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "BD-08 1115"
+   ],
+   "common_name": "BD-08 1115",
+   "n_papers": 0
   },
   {
    "source_id": "2062449175373409152",
@@ -3586,11 +4326,14 @@
    "ruwe": 1.035,
    "main_id": "IRAS 20102+4003",
    "otype": "LP*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "IRAS 20102+4003"
+   ],
+   "common_name": "IRAS 20102+4003"
   },
   {
    "source_id": "5350347383221980032",
@@ -3601,11 +4344,15 @@
    "ruwe": 1.306,
    "main_id": "Cl* Trumpler 14 MJ 315",
    "otype": "Y*?",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Young stellar object candidate",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "Trumpler 14 MJ 315"
+   ],
+   "common_name": "Trumpler 14 MJ 315",
+   "n_papers": 0
   },
   {
    "source_id": "5857807836679775872",
@@ -3616,11 +4363,14 @@
    "ruwe": 20.816,
    "main_id": "[W74] 47",
    "otype": "AB?",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "47"
+   ],
+   "common_name": "47"
   },
   {
    "source_id": "1981413759654971008",
@@ -3631,11 +4381,14 @@
    "ruwe": 3.916,
    "main_id": "EM* MWC 645",
    "otype": "Be*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "MWC 645"
+   ],
+   "common_name": "MWC 645"
   },
   {
    "source_id": "4035907203854415488",
@@ -3646,11 +4399,14 @@
    "ruwe": 6.78,
    "main_id": "IRAS 18025-3906",
    "otype": "pA*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "IRAS 18025-3906"
+   ],
+   "common_name": "IRAS 18025-3906"
   },
   {
    "source_id": "5335709477519159936",
@@ -3661,11 +4417,15 @@
    "ruwe": 1.448,
    "main_id": "HD 306753",
    "otype": "pA?",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "HD 306753",
+    "HD306753"
+   ],
+   "common_name": "HD 306753"
   },
   {
    "source_id": "4091447315744020096",
@@ -3676,11 +4436,14 @@
    "ruwe": 1.684,
    "main_id": "IRAS 18207-1956",
    "otype": "LP?",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "IRAS 18207-1956"
+   ],
+   "common_name": "IRAS 18207-1956"
   },
   {
    "source_id": "5971700984802673792",
@@ -3691,11 +4454,14 @@
    "ruwe": null,
    "main_id": "IRAS 16506-3605",
    "otype": "LP?",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "IRAS 16506-3605"
+   ],
+   "common_name": "IRAS 16506-3605"
   },
   {
    "source_id": "4145628293826434176",
@@ -3706,11 +4472,14 @@
    "ruwe": 1.519,
    "main_id": "Hen 3-1634",
    "otype": "Em*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "Hen 3-1634"
+   ],
+   "common_name": "Hen 3-1634"
   },
   {
    "source_id": "6448785024330499456",
@@ -3721,11 +4490,15 @@
    "ruwe": 3.863,
    "main_id": "V* RR Tel",
    "otype": "Sy*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "RR Tel",
+    "RR Telescopii"
+   ],
+   "common_name": "RR Tel"
   },
   {
    "source_id": "4594497834189213184",
@@ -3736,11 +4509,15 @@
    "ruwe": 11.641,
    "main_id": "* mu.02 Her A",
    "otype": "PM*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "mu2 Her A",
+    "mu2 Her"
+   ],
+   "common_name": "mu2 Her A"
   },
   {
    "source_id": "1976697988636667136",
@@ -3751,11 +4528,14 @@
    "ruwe": 4.3,
    "main_id": "G 215-41",
    "otype": "PM*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "G 215-41"
+   ],
+   "common_name": "G 215-41"
   },
   {
    "source_id": "5411404225965521024",
@@ -3766,11 +4546,14 @@
    "ruwe": 1.117,
    "main_id": "LS 1351",
    "otype": "s*b",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "LS 1351"
+   ],
+   "common_name": "LS 1351"
   },
   {
    "source_id": "5794858077215766656",
@@ -3781,11 +4564,15 @@
    "ruwe": 1.029,
    "main_id": "HD 138403",
    "otype": "PN",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "HD 138403",
+    "HD138403"
+   ],
+   "common_name": "HD 138403"
   },
   {
    "source_id": "5357133839539908480",
@@ -3796,7 +4583,6 @@
    "ruwe": 17.084,
    "main_id": "",
    "otype": "",
-   "otype_source": "",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
@@ -3811,11 +4597,14 @@
    "ruwe": 1.183,
    "main_id": "TYC 5906-85-1",
    "otype": "*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "TYC 5906-85-1"
+   ],
+   "common_name": "TYC 5906-85-1"
   },
   {
    "source_id": "3017266168126793984",
@@ -3826,11 +4615,16 @@
    "ruwe": 3.65,
    "main_id": "V* KZ Ori",
    "otype": "Or*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "KZ Ori",
+    "KZ Orionis"
+   ],
+   "common_name": "KZ Ori",
+   "n_papers": 0
   },
   {
    "source_id": "4050050153205129984",
@@ -3841,11 +4635,14 @@
    "ruwe": 3.783,
    "main_id": "IRAS 18075-3000",
    "otype": "*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "IRAS 18075-3000"
+   ],
+   "common_name": "IRAS 18075-3000"
   },
   {
    "source_id": "5946845601071213696",
@@ -3856,11 +4653,14 @@
    "ruwe": 1.258,
    "main_id": "CD-49 11554",
    "otype": "pA*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "CD-49 11554"
+   ],
+   "common_name": "CD-49 11554"
   },
   {
    "source_id": "5250393667337774336",
@@ -3871,11 +4671,15 @@
    "ruwe": 2.964,
    "main_id": "V* IW Car",
    "otype": "pA*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "IW Car",
+    "IW Carinae"
+   ],
+   "common_name": "IW Car"
   },
   {
    "source_id": "4205259177433239808",
@@ -3886,11 +4690,15 @@
    "ruwe": 1.093,
    "main_id": "HD 176510",
    "otype": "*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "HD 176510",
+    "HD176510"
+   ],
+   "common_name": "HD 176510"
   },
   {
    "source_id": "4305399191770339840",
@@ -3901,11 +4709,15 @@
    "ruwe": 1.372,
    "main_id": "V* TW Aql",
    "otype": "pA*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "TW Aql",
+    "TW Aquilae"
+   ],
+   "common_name": "TW Aql"
   },
   {
    "source_id": "6871175064823382912",
@@ -3916,11 +4728,15 @@
    "ruwe": 1.074,
    "main_id": "HD 187885",
    "otype": "pA*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "HD 187885",
+    "HD187885"
+   ],
+   "common_name": "HD 187885"
   },
   {
    "source_id": "5338054224765931648",
@@ -3931,11 +4747,14 @@
    "ruwe": 8.79,
    "main_id": "IRAS 10596-6037",
    "otype": "*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "IRAS 10596-6037"
+   ],
+   "common_name": "IRAS 10596-6037"
   },
   {
    "source_id": "5874676780239373696",
@@ -3946,11 +4765,14 @@
    "ruwe": 4.854,
    "main_id": "UCAC2 4394248",
    "otype": "pA?",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "UCAC2 4394248"
+   ],
+   "common_name": "UCAC2 4394248"
   },
   {
    "source_id": "2281099122804000384",
@@ -3961,11 +4783,15 @@
    "ruwe": 1.192,
    "main_id": "TYC 4601-1543-1",
    "otype": "Or*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "TYC 4601-1543-1"
+   ],
+   "common_name": "TYC 4601-1543-1",
+   "n_papers": 0
   },
   {
    "source_id": "5258349561694308096",
@@ -3976,11 +4802,16 @@
    "ruwe": 8.191,
    "main_id": "HD 87643",
    "otype": "Or*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "HD 87643",
+    "HD87643"
+   ],
+   "common_name": "HD 87643",
+   "n_papers": 1
   },
   {
    "source_id": "4056598878823500288",
@@ -3991,7 +4822,6 @@
    "ruwe": 1.602,
    "main_id": "",
    "otype": "",
-   "otype_source": "",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
@@ -4006,11 +4836,16 @@
    "ruwe": null,
    "main_id": "HD 100453",
    "otype": "Ae*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Herbig Ae/Be star",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "HD 100453",
+    "HD100453"
+   ],
+   "common_name": "HD 100453",
+   "n_papers": 29
   },
   {
    "source_id": "5818023039182441600",
@@ -4021,11 +4856,14 @@
    "ruwe": 1.126,
    "main_id": "CD-62 1103",
    "otype": "*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "CD-62 1103"
+   ],
+   "common_name": "CD-62 1103"
   },
   {
    "source_id": "6060828565581083264",
@@ -4036,11 +4874,14 @@
    "ruwe": 1.412,
    "main_id": "IRAS 12360-5740",
    "otype": "pA*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "IRAS 12360-5740"
+   ],
+   "common_name": "IRAS 12360-5740"
   },
   {
    "source_id": "6050951072812273664",
@@ -4051,11 +4892,15 @@
    "ruwe": 1.75,
    "main_id": "Haro 1-8",
    "otype": "Or*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "Haro 1-8"
+   ],
+   "common_name": "Haro 1-8",
+   "n_papers": 0
   },
   {
    "source_id": "4304140835063746688",
@@ -4066,11 +4911,14 @@
    "ruwe": 1.621,
    "main_id": "PM2000 79056",
    "otype": "*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "PM2000 79056"
+   ],
+   "common_name": "PM2000 79056"
   },
   {
    "source_id": "159965197946584320",
@@ -4081,7 +4929,6 @@
    "ruwe": 1.791,
    "main_id": "",
    "otype": "",
-   "otype_source": "",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
@@ -4096,11 +4943,14 @@
    "ruwe": 2.437,
    "main_id": "IRAS 11353-5456",
    "otype": "PN?",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "IRAS 11353-5456"
+   ],
+   "common_name": "IRAS 11353-5456"
   },
   {
    "source_id": "4044520262548753152",
@@ -4111,11 +4961,14 @@
    "ruwe": 1.638,
    "main_id": "IRAS 18158-3445",
    "otype": "pA*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "IRAS 18158-3445"
+   ],
+   "common_name": "IRAS 18158-3445"
   },
   {
    "source_id": "2061430134240761728",
@@ -4126,11 +4979,14 @@
    "ruwe": 1.097,
    "main_id": "EM* MWC 342",
    "otype": "LP?",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "MWC 342"
+   ],
+   "common_name": "MWC 342"
   },
   {
    "source_id": "6102199477284607872",
@@ -4141,11 +4997,15 @@
    "ruwe": 1.191,
    "main_id": "HD 129590",
    "otype": "*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "Debris disk",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "HD 129590",
+    "HD129590"
+   ],
+   "common_name": "HD 129590"
   },
   {
    "source_id": "5365229101283850496",
@@ -4156,7 +5016,6 @@
    "ruwe": 1.024,
    "main_id": "",
    "otype": "",
-   "otype_source": "",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
@@ -4171,7 +5030,6 @@
    "ruwe": 1.063,
    "main_id": "",
    "otype": "",
-   "otype_source": "",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
@@ -4186,11 +5044,14 @@
    "ruwe": 3.189,
    "main_id": "IRAS 15556-5444",
    "otype": "pA*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "IRAS 15556-5444"
+   ],
+   "common_name": "IRAS 15556-5444"
   },
   {
    "source_id": "4470790101628029440",
@@ -4201,11 +5062,15 @@
    "ruwe": 1.394,
    "main_id": "V* V2053 Oph",
    "otype": "pA*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "V2053 Oph",
+    "V2053 Ophiuchi"
+   ],
+   "common_name": "V2053 Oph"
   },
   {
    "source_id": "2206513437999356800",
@@ -4216,11 +5081,14 @@
    "ruwe": 1.254,
    "main_id": "ZTF J221758.24+644257.2",
    "otype": "LP*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "ZTF J221758.24+644257.2"
+   ],
+   "common_name": "ZTF J221758.24+644257.2"
   },
   {
    "source_id": "5520238967817034880",
@@ -4231,11 +5099,14 @@
    "ruwe": 1.42,
    "main_id": "IRAS 08143-4406",
    "otype": "pA*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "IRAS 08143-4406"
+   ],
+   "common_name": "IRAS 08143-4406"
   },
   {
    "source_id": "2920462587441265536",
@@ -4246,11 +5117,14 @@
    "ruwe": 1.211,
    "main_id": "Gaia DR3 2920462587441265536",
    "otype": "EB*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "Gaia DR3 2920462587441265536"
+   ],
+   "common_name": "Gaia DR3 2920462587441265536"
   },
   {
    "source_id": "4951343581363764736",
@@ -4261,11 +5135,14 @@
    "ruwe": 1.144,
    "main_id": "CD-40 632",
    "otype": "**",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "CD-40 632"
+   ],
+   "common_name": "CD-40 632"
   },
   {
    "source_id": "2072769054079863040",
@@ -4276,11 +5153,14 @@
    "ruwe": 5.602,
    "main_id": "EM* AS 373",
    "otype": "Sy*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "AS 373"
+   ],
+   "common_name": "AS 373"
   },
   {
    "source_id": "6736747708089687936",
@@ -4291,11 +5171,14 @@
    "ruwe": 1.388,
    "main_id": "LSE 63",
    "otype": "pA*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "LSE 63"
+   ],
+   "common_name": "LSE 63"
   },
   {
    "source_id": "4262105710944480256",
@@ -4306,7 +5189,6 @@
    "ruwe": 1.127,
    "main_id": "",
    "otype": "",
-   "otype_source": "",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
@@ -4321,11 +5203,15 @@
    "ruwe": 1.278,
    "main_id": "IRAS 04114+1150",
    "otype": "TT?",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "T Tauri candidate",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "IRAS 04114+1150"
+   ],
+   "common_name": "IRAS 04114+1150",
+   "n_papers": 0
   },
   {
    "source_id": "5201360671411974912",
@@ -4336,11 +5222,16 @@
    "ruwe": 1.227,
    "main_id": "V* CT Cha",
    "otype": "Or*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "CT Cha",
+    "CT Chamaeleontis"
+   ],
+   "common_name": "CT Cha",
+   "n_papers": 13
   },
   {
    "source_id": "2034134414507432064",
@@ -4351,11 +5242,14 @@
    "ruwe": 2.24,
    "main_id": "IRAS 20000+3239",
    "otype": "LP*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "IRAS 20000+3239"
+   ],
+   "common_name": "IRAS 20000+3239"
   },
   {
    "source_id": "889186258955085440",
@@ -4366,7 +5260,6 @@
    "ruwe": 1.524,
    "main_id": "",
    "otype": "",
-   "otype_source": "",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
@@ -4381,11 +5274,14 @@
    "ruwe": 1.106,
    "main_id": "TYC 4293-103-1",
    "otype": "*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "TYC 4293-103-1"
+   ],
+   "common_name": "TYC 4293-103-1"
   },
   {
    "source_id": "5993693004064371712",
@@ -4396,11 +5292,14 @@
    "ruwe": 2.35,
    "main_id": "IRAS 16097-4051",
    "otype": "LP?",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "IRAS 16097-4051"
+   ],
+   "common_name": "IRAS 16097-4051"
   },
   {
    "source_id": "5240643988513310592",
@@ -4411,11 +5310,15 @@
    "ruwe": 1.091,
    "main_id": "WRAY 15-788",
    "otype": "Y*O",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Young stellar object",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "WRAY 15-788"
+   ],
+   "common_name": "WRAY 15-788",
+   "n_papers": 0
   },
   {
    "source_id": "4161796857143755264",
@@ -4426,11 +5329,14 @@
    "ruwe": 1.075,
    "main_id": "IRAS 17364-1238",
    "otype": "pA?",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "IRAS 17364-1238"
+   ],
+   "common_name": "IRAS 17364-1238"
   },
   {
    "source_id": "5258914706349974656",
@@ -4441,11 +5347,15 @@
    "ruwe": 2.129,
    "main_id": "THA 35-II-3",
    "otype": "Or*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "THA 35-II-3"
+   ],
+   "common_name": "THA 35-II-3",
+   "n_papers": 0
   },
   {
    "source_id": "4260271931711082240",
@@ -4456,11 +5366,15 @@
    "ruwe": 1.139,
    "main_id": "2MASS J18450591-0059009",
    "otype": "Y*O",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Young stellar object",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "2MASS J18450591-0059009"
+   ],
+   "common_name": "2MASS J18450591-0059009",
+   "n_papers": 0
   },
   {
    "source_id": "4654621505126284288",
@@ -4471,11 +5385,15 @@
    "ruwe": 1.378,
    "main_id": "HD 269006",
    "otype": "s*b",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "HD 269006",
+    "HD269006"
+   ],
+   "common_name": "HD 269006"
   },
   {
    "source_id": "120746928149657856",
@@ -4486,7 +5404,6 @@
    "ruwe": 1.832,
    "main_id": "",
    "otype": "",
-   "otype_source": "",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
@@ -4501,11 +5418,14 @@
    "ruwe": 1.24,
    "main_id": "PN K 2-16",
    "otype": "PN",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "PN K 2-16"
+   ],
+   "common_name": "PN K 2-16"
   },
   {
    "source_id": "6724009659719663872",
@@ -4516,11 +5436,15 @@
    "ruwe": 1.016,
    "main_id": "HD 164891",
    "otype": "HB*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "HD 164891",
+    "HD164891"
+   ],
+   "common_name": "HD 164891"
   },
   {
    "source_id": "4104509513893397760",
@@ -4531,11 +5455,14 @@
    "ruwe": 8.891,
    "main_id": "IRAS 18321-1401",
    "otype": "PN?",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "IRAS 18321-1401"
+   ],
+   "common_name": "IRAS 18321-1401"
   },
   {
    "source_id": "4065191326058484352",
@@ -4546,11 +5473,15 @@
    "ruwe": 1.323,
    "main_id": "V* V1956 Sgr",
    "otype": "LP*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "V1956 Sgr",
+    "V1956 Sagittarii"
+   ],
+   "common_name": "V1956 Sgr"
   },
   {
    "source_id": "1720138697015345024",
@@ -4561,11 +5492,14 @@
    "ruwe": 1.087,
    "main_id": "IC 3568",
    "otype": "PN",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "IC 3568"
+   ],
+   "common_name": "IC 3568"
   },
   {
    "source_id": "4375733198228433664",
@@ -4576,11 +5510,14 @@
    "ruwe": 1.017,
    "main_id": "TYC 419-1318-1",
    "otype": "*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "TYC 419-1318-1"
+   ],
+   "common_name": "TYC 419-1318-1"
   },
   {
    "source_id": "551474595378400000",
@@ -4591,7 +5528,6 @@
    "ruwe": 0.996,
    "main_id": "",
    "otype": "",
-   "otype_source": "",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
@@ -4606,11 +5542,14 @@
    "ruwe": 1.112,
    "main_id": "LS 4950",
    "otype": "s*b",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "LS 4950"
+   ],
+   "common_name": "LS 4950"
   },
   {
    "source_id": "156907907082740480",
@@ -4621,7 +5560,6 @@
    "ruwe": 2.13,
    "main_id": "",
    "otype": "",
-   "otype_source": "",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
@@ -4636,11 +5574,14 @@
    "ruwe": 1.352,
    "main_id": "TYC 8357-27-1",
    "otype": "*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "TYC 8357-27-1"
+   ],
+   "common_name": "TYC 8357-27-1"
   },
   {
    "source_id": "5916768838440511744",
@@ -4651,11 +5592,14 @@
    "ruwe": 2.273,
    "main_id": "CD-57 6722",
    "otype": "LP*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "CD-57 6722"
+   ],
+   "common_name": "CD-57 6722"
   },
   {
    "source_id": "6035606597786562048",
@@ -4666,11 +5610,15 @@
    "ruwe": 1.07,
    "main_id": "WRAY 15-1443",
    "otype": "TT*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "T Tauri star",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "WRAY 15-1443"
+   ],
+   "common_name": "WRAY 15-1443",
+   "n_papers": 0
   },
   {
    "source_id": "5958869413582857472",
@@ -4681,11 +5629,14 @@
    "ruwe": 1.42,
    "main_id": "IRAS 17334-4243",
    "otype": "*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "IRAS 17334-4243"
+   ],
+   "common_name": "IRAS 17334-4243"
   },
   {
    "source_id": "1299564195037054592",
@@ -4696,11 +5647,14 @@
    "ruwe": 0.732,
    "main_id": "NGC 6210",
    "otype": "PN",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "NGC 6210"
+   ],
+   "common_name": "NGC 6210"
   },
   {
    "source_id": "5849170829222383744",
@@ -4711,11 +5665,14 @@
    "ruwe": 1.027,
    "main_id": "TYC 9018-717-1",
    "otype": "*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "TYC 9018-717-1"
+   ],
+   "common_name": "TYC 9018-717-1"
   },
   {
    "source_id": "5899715786733345536",
@@ -4726,11 +5683,14 @@
    "ruwe": 1.536,
    "main_id": "WRAY 15-1269",
    "otype": "PN",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "WRAY 15-1269"
+   ],
+   "common_name": "WRAY 15-1269"
   },
   {
    "source_id": "2167591280437990656",
@@ -4741,11 +5701,15 @@
    "ruwe": 5.447,
    "main_id": "V* V Cyg",
    "otype": "C*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "V Cyg",
+    "V Cygni"
+   ],
+   "common_name": "V Cyg"
   },
   {
    "source_id": "6649005065254270208",
@@ -4756,11 +5720,14 @@
    "ruwe": 3.841,
    "main_id": "WRAY 16-400",
    "otype": "PN",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "WRAY 16-400"
+   ],
+   "common_name": "WRAY 16-400"
   },
   {
    "source_id": "4264130225435391616",
@@ -4771,11 +5738,14 @@
    "ruwe": 3.246,
    "main_id": "IRAS 19094+0006",
    "otype": "LP*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "IRAS 19094+0006"
+   ],
+   "common_name": "IRAS 19094+0006"
   },
   {
    "source_id": "4159831681956533888",
@@ -4786,7 +5756,6 @@
    "ruwe": 1.147,
    "main_id": "",
    "otype": "",
-   "otype_source": "",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
@@ -4801,11 +5770,14 @@
    "ruwe": 2.032,
    "main_id": "[KW97] 34-26",
    "otype": "Em*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "34-26"
+   ],
+   "common_name": "34-26"
   },
   {
    "source_id": "5917195002285834240",
@@ -4816,11 +5788,14 @@
    "ruwe": 1.864,
    "main_id": "CPD-56 8032",
    "otype": "PN",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "CPD-56 8032"
+   ],
+   "common_name": "CPD-56 8032"
   },
   {
    "source_id": "5849962851220246016",
@@ -4831,11 +5806,14 @@
    "ruwe": 1.529,
    "main_id": "IRAS 14325-6428",
    "otype": "pA*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "IRAS 14325-6428"
+   ],
+   "common_name": "IRAS 14325-6428"
   },
   {
    "source_id": "5533427747232584192",
@@ -4846,11 +5824,15 @@
    "ruwe": 6.535,
    "main_id": "V* RX Pup",
    "otype": "Sy*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "RX Pup",
+    "RX Puppis"
+   ],
+   "common_name": "RX Pup"
   },
   {
    "source_id": "422941033260805504",
@@ -4861,7 +5843,6 @@
    "ruwe": 1.063,
    "main_id": "",
    "otype": "",
-   "otype_source": "",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
@@ -4876,11 +5857,14 @@
    "ruwe": 2.423,
    "main_id": "EM* AS 210",
    "otype": "Sy*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "AS 210"
+   ],
+   "common_name": "AS 210"
   },
   {
    "source_id": "5997022192152593664",
@@ -4891,11 +5875,16 @@
    "ruwe": 2.158,
    "main_id": "V* V1094 Sco",
    "otype": "TT*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "T Tauri star",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "V1094 Sco",
+    "V1094 Scorpii"
+   ],
+   "common_name": "V1094 Sco",
+   "n_papers": 5
   },
   {
    "source_id": "5519008992262632320",
@@ -4906,11 +5895,14 @@
    "ruwe": 2.101,
    "main_id": "UCAC4 220-017743",
    "otype": "*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "UCAC4 220-017743"
+   ],
+   "common_name": "UCAC4 220-017743"
   },
   {
    "source_id": "3005222633152619904",
@@ -4921,11 +5913,15 @@
    "ruwe": 3.919,
    "main_id": "EM* AS 119",
    "otype": "TT*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "T Tauri star",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "AS 119"
+   ],
+   "common_name": "AS 119",
+   "n_papers": 0
   },
   {
    "source_id": "5951744578226353408",
@@ -4936,7 +5932,6 @@
    "ruwe": 4.234,
    "main_id": "",
    "otype": "",
-   "otype_source": "",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
@@ -4951,11 +5946,14 @@
    "ruwe": 1.779,
    "main_id": "IRAS 18213-2257",
    "otype": "PN?",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "IRAS 18213-2257"
+   ],
+   "common_name": "IRAS 18213-2257"
   },
   {
    "source_id": "3214667817149767296",
@@ -4966,11 +5964,16 @@
    "ruwe": 3.139,
    "main_id": "V* V1012 Ori",
    "otype": "Or*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "V1012 Ori",
+    "V1012 Orionis"
+   ],
+   "common_name": "V1012 Ori",
+   "n_papers": 1
   },
   {
    "source_id": "5335220267909593216",
@@ -4981,11 +5984,15 @@
    "ruwe": 1.03,
    "main_id": "ASAS J115946-6101.1",
    "otype": "Or*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "ASAS J115946-6101.1"
+   ],
+   "common_name": "ASAS J115946-6101.1",
+   "n_papers": 0
   },
   {
    "source_id": "6110141563309613056",
@@ -4996,11 +6003,15 @@
    "ruwe": 1.156,
    "main_id": "CD-40 8434",
    "otype": "TT*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "T Tauri star",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "CD-40 8434"
+   ],
+   "common_name": "CD-40 8434",
+   "n_papers": 0
   },
   {
    "source_id": "4580154606223711872",
@@ -5011,11 +6022,15 @@
    "ruwe": 9.019,
    "main_id": "HD 335675",
    "otype": "pA*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "HD 335675",
+    "HD335675"
+   ],
+   "common_name": "HD 335675"
   },
   {
    "source_id": "6049118388788178816",
@@ -5026,11 +6041,15 @@
    "ruwe": 2.26,
    "main_id": "DoAr 25",
    "otype": "TT*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "T Tauri star",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "DoAr 25"
+   ],
+   "common_name": "DoAr 25",
+   "n_papers": 8
   },
   {
    "source_id": "2023932149190953600",
@@ -5041,11 +6060,14 @@
    "ruwe": 1.792,
    "main_id": "TYC 2128-2121-1",
    "otype": "*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "TYC 2128-2121-1"
+   ],
+   "common_name": "TYC 2128-2121-1"
   },
   {
    "source_id": "5683058532308562176",
@@ -5056,11 +6078,14 @@
    "ruwe": 1.124,
    "main_id": "2MASS J09211077-1623290",
    "otype": "Pe*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "2MASS J09211077-1623290"
+   ],
+   "common_name": "2MASS J09211077-1623290"
   },
   {
    "source_id": "4038155846929632384",
@@ -5071,11 +6096,15 @@
    "ruwe": 1.003,
    "main_id": "HD 321589",
    "otype": "Em*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "HD 321589",
+    "HD321589"
+   ],
+   "common_name": "HD 321589"
   },
   {
    "source_id": "5526376274227119232",
@@ -5086,11 +6115,15 @@
    "ruwe": 1.139,
    "main_id": "CD-42 4255",
    "otype": "Y*O",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Young stellar object",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "CD-42 4255"
+   ],
+   "common_name": "CD-42 4255",
+   "n_papers": 0
   },
   {
    "source_id": "2168724013630822784",
@@ -5101,11 +6134,15 @@
    "ruwe": 1.148,
    "main_id": "EM* LkHA 321",
    "otype": "Or*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "LkHa 321"
+   ],
+   "common_name": "LkHa 321",
+   "n_papers": 1
   },
   {
    "source_id": "2039761955515806848",
@@ -5116,11 +6153,14 @@
    "ruwe": 1.084,
    "main_id": "V* V379 Lyr",
    "otype": "LP*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "V379 Lyr"
+   ],
+   "common_name": "V379 Lyr"
   },
   {
    "source_id": "2067031939819593600",
@@ -5131,11 +6171,15 @@
    "ruwe": 1.147,
    "main_id": "EM* AS 443",
    "otype": "Ae*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Herbig Ae/Be star",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "AS 443"
+   ],
+   "common_name": "AS 443",
+   "n_papers": 0
   },
   {
    "source_id": "3406081865148861440",
@@ -5146,11 +6190,16 @@
    "ruwe": 1.524,
    "main_id": "V* DR Tau",
    "otype": "Or*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "DR Tau",
+    "DR Tauri"
+   ],
+   "common_name": "DR Tau",
+   "n_papers": 17
   },
   {
    "source_id": "3100007377355258112",
@@ -5161,11 +6210,14 @@
    "ruwe": null,
    "main_id": "TYC 4810-2193-1",
    "otype": "*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "TYC 4810-2193-1"
+   ],
+   "common_name": "TYC 4810-2193-1"
   },
   {
    "source_id": "4207586980945067648",
@@ -5176,11 +6228,15 @@
    "ruwe": 1.193,
    "main_id": "IRAS 19205-0746",
    "otype": "Y*?",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Young stellar object candidate",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "IRAS 19205-0746"
+   ],
+   "common_name": "IRAS 19205-0746",
+   "n_papers": 0
   },
   {
    "source_id": "4240112390324832384",
@@ -5191,11 +6247,14 @@
    "ruwe": 7.288,
    "main_id": "IRAS 19386+0155",
    "otype": "pA*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "IRAS 19386+0155"
+   ],
+   "common_name": "IRAS 19386+0155"
   },
   {
    "source_id": "120423461276362496",
@@ -5206,7 +6265,6 @@
    "ruwe": 1.264,
    "main_id": "",
    "otype": "",
-   "otype_source": "",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
@@ -5221,11 +6279,15 @@
    "ruwe": 1.131,
    "main_id": "HD 96576",
    "otype": "*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "HD 96576",
+    "HD96576"
+   ],
+   "common_name": "HD 96576"
   },
   {
    "source_id": "6139566040653797504",
@@ -5236,11 +6298,14 @@
    "ruwe": 1.773,
    "main_id": "IRAS 12456-4226",
    "otype": "*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "IRAS 12456-4226"
+   ],
+   "common_name": "IRAS 12456-4226"
   },
   {
    "source_id": "518137024874338048",
@@ -5251,7 +6316,6 @@
    "ruwe": 1.048,
    "main_id": "",
    "otype": "",
-   "otype_source": "",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
@@ -5266,11 +6330,14 @@
    "ruwe": 2.739,
    "main_id": "IRAS 18106-2423",
    "otype": "LP?",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "IRAS 18106-2423"
+   ],
+   "common_name": "IRAS 18106-2423"
   },
   {
    "source_id": "6243393817024157184",
@@ -5281,11 +6348,15 @@
    "ruwe": 1.164,
    "main_id": "ATO J241.0901-21.5080",
    "otype": "Or*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "ATO J241.0901-21.5080"
+   ],
+   "common_name": "ATO J241.0901-21.5080",
+   "n_papers": 0
   },
   {
    "source_id": "6242970711201462144",
@@ -5296,11 +6367,15 @@
    "ruwe": 1.356,
    "main_id": "2MASS J16100501-2132318",
    "otype": "TT*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "T Tauri star",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "2MASS J16100501-2132318"
+   ],
+   "common_name": "2MASS J16100501-2132318",
+   "n_papers": 0
   },
   {
    "source_id": "5201128124701636864",
@@ -5311,11 +6386,16 @@
    "ruwe": 1.551,
    "main_id": "HD 97048",
    "otype": "Ae*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Herbig Ae/Be star",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "HD 97048",
+    "HD97048"
+   ],
+   "common_name": "HD 97048",
+   "n_papers": 27
   },
   {
    "source_id": "3403535563721314944",
@@ -5326,11 +6406,15 @@
    "ruwe": 1.334,
    "main_id": "2MASS J05422123+2236471",
    "otype": "TT*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "T Tauri star",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "2MASS J05422123+2236471"
+   ],
+   "common_name": "2MASS J05422123+2236471",
+   "n_papers": 0
   },
   {
    "source_id": "6017963658099477504",
@@ -5341,7 +6425,6 @@
    "ruwe": 2.021,
    "main_id": "",
    "otype": "",
-   "otype_source": "",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
@@ -5356,11 +6439,15 @@
    "ruwe": 1.005,
    "main_id": "HD 273721",
    "otype": "*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "HD 273721",
+    "HD273721"
+   ],
+   "common_name": "HD 273721"
   },
   {
    "source_id": "413113426537060096",
@@ -5371,7 +6458,6 @@
    "ruwe": 3.064,
    "main_id": "",
    "otype": "",
-   "otype_source": "",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
@@ -5386,11 +6472,15 @@
    "ruwe": 1.165,
    "main_id": "CPD-68 1894",
    "otype": "TT*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "T Tauri star",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "CPD-68 1894"
+   ],
+   "common_name": "CPD-68 1894",
+   "n_papers": 0
   },
   {
    "source_id": "6049152267490979072",
@@ -5401,11 +6491,16 @@
    "ruwe": 1.416,
    "main_id": "EM* SR 21A",
    "otype": "TT*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "T Tauri star",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "SR 21A",
+    "SR 21"
+   ],
+   "common_name": "SR 21A",
+   "n_papers": 6
   },
   {
    "source_id": "3015637177227123072",
@@ -5416,11 +6511,15 @@
    "ruwe": 9.222,
    "main_id": "Haro 7-1",
    "otype": "Or*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "Haro 7-1"
+   ],
+   "common_name": "Haro 7-1",
+   "n_papers": 0
   },
   {
    "source_id": "4254801212899505408",
@@ -5431,11 +6530,14 @@
    "ruwe": 1.235,
    "main_id": "TYC 5122-712-1",
    "otype": "*",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "TYC 5122-712-1"
+   ],
+   "common_name": "TYC 5122-712-1"
   },
   {
    "source_id": "6049142410542091648",
@@ -5446,11 +6548,15 @@
    "ruwe": 1.318,
    "main_id": "EM* SR 4",
    "otype": "Or*",
-   "otype_source": "csv",
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "SR 4"
+   ],
+   "common_name": "SR 4",
+   "n_papers": 1
   },
   {
    "source_id": "4457218245479455744",
@@ -5461,11 +6567,14 @@
    "ruwe": 0.959,
    "main_id": "IC 4593",
    "otype": "PN",
-   "otype_source": "csv",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
-   "n_images": 1
+   "n_images": 1,
+   "names": [
+    "IC 4593"
+   ],
+   "common_name": "IC 4593"
   },
   {
    "source_id": "5861762230260087936",
@@ -5476,7 +6585,6 @@
    "ruwe": 3.82,
    "main_id": "",
    "otype": "",
-   "otype_source": "",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
@@ -5491,7 +6599,6 @@
    "ruwe": 2.694,
    "main_id": "",
    "otype": "",
-   "otype_source": "",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
@@ -5506,7 +6613,6 @@
    "ruwe": 8.564,
    "main_id": "",
    "otype": "",
-   "otype_source": "",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
@@ -5521,7 +6627,6 @@
    "ruwe": 1.797,
    "main_id": "",
    "otype": "",
-   "otype_source": "",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
@@ -5536,7 +6641,6 @@
    "ruwe": 4.708,
    "main_id": "",
    "otype": "",
-   "otype_source": "",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
@@ -5551,7 +6655,6 @@
    "ruwe": 3.543,
    "main_id": "",
    "otype": "",
-   "otype_source": "",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
@@ -5566,7 +6669,6 @@
    "ruwe": 5.527,
    "main_id": "",
    "otype": "",
-   "otype_source": "",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
@@ -5581,7 +6683,6 @@
    "ruwe": 11.413,
    "main_id": "",
    "otype": "",
-   "otype_source": "",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
@@ -5596,7 +6697,6 @@
    "ruwe": 3.209,
    "main_id": "",
    "otype": "",
-   "otype_source": "",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
@@ -5611,7 +6711,6 @@
    "ruwe": 1.173,
    "main_id": "",
    "otype": "",
-   "otype_source": "",
    "ppd": false,
    "ppd_reason": "",
    "debris": "",

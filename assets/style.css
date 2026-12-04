@@ -82,3 +82,5 @@ tbody tr.debris td:first-child{color:var(--debris)}
 footer{color:var(--muted);font-size:12px;padding:14px 24px 26px}
 #lightbox{position:fixed;inset:0;background:#000e;display:flex;align-items:center;justify-content:center;z-index:50;cursor:zoom-out}
 #lightbox img{max-width:94vw;max-height:94vh;image-rendering:pixelated}
+.tag{display:inline-block;font-size:10.5px;padding:0 6px;border-radius:999px;border:1px solid var(--line);color:var(--muted)}
+ol.refs .j a{font-size:12px}

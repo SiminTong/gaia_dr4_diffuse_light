@@ -5,7 +5,7 @@ on:
     branches: [main]
   workflow_dispatch:
   schedule:
-    - cron: "17 6 1 * *"   # monthly: refresh the SIMBAD bibliographies
+    - cron: "17 6 1 * *"   # monthly: search arXiv again for new papers
 
 permissions:
   contents: read
@@ -14,7 +14,7 @@ permissions:
 
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false   # let a long arXiv search finish; later pushes queue
 
 jobs:
   build:
@@ -26,31 +26,33 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Month stamp for the SIMBAD cache
+      - name: Month stamp for the arXiv cache
         id: stamp
         run: echo "month=$(date -u +%Y-%m)" >> "$GITHUB_OUTPUT"
 
-      - name: Cache SIMBAD answers (refreshed monthly)
-        uses: actions/cache@v4
+      # arXiv results are kept between runs and searched again each month
+      - name: Restore arXiv cache
+        uses: actions/cache/restore@v4
         with:
           path: .cache
-          key: simbad-${{ steps.stamp.outputs.month }}-${{ hashFiles('data/sources.csv', 'scripts/build_data.py') }}
+          key: arxiv-${{ steps.stamp.outputs.month }}-${{ github.run_id }}
+          restore-keys: arxiv-${{ steps.stamp.outputs.month }}-
 
-      - name: Check SIMBAD TAP (diagnostic only)
-        continue-on-error: true
+      - name: Match images, search arXiv for disk hosts (2011-2026)
+        timeout-minutes: 90
         run: |
-          for host in simbad.cds.unistra.fr simbad.harvard.edu; do
-            echo "=== $host ==="
-            curl -sS -i -m 30 -G "https://$host/simbad/sim-tap/sync" \
-              --data-urlencode "REQUEST=doQuery" --data-urlencode "LANG=ADQL" \
-              --data-urlencode "FORMAT=json" \
-              --data-urlencode "QUERY=SELECT TOP 1 main_id, otype FROM basic WHERE main_id = 'V* TW Hya'" \
-              | head -c 1500; echo
-          done
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            python scripts/build_data.py --refresh
+          else
+            python scripts/build_data.py
+          fi
 
-      - name: Match images, cross-match SIMBAD, fetch 2011-2026 papers
-        timeout-minutes: 30
-        run: python scripts/build_data.py
+      - name: Save arXiv cache (also after a partial run)
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: .cache
+          key: arxiv-${{ steps.stamp.outputs.month }}-${{ github.run_id }}
 
       - name: Assemble site
         run: |
