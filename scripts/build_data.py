@@ -11,7 +11,9 @@ Steps
   4. For each disk host, turn the SIMBAD main_id into the common name(s) used in papers
      ("V* TW Hya" -> "TW Hya", "TW Hydrae") and search arXiv titles and abstracts,
      2011-2026. Each hit is checked: the name must really appear in its title or abstract.
-  5. Write data/sources.json, data/images.json and data/papers.json for the web page.
+  5. Attach the diskatlas name (github.com/SiminTong/diskatlas) of each source that is also
+     in that atlas, from data/diskatlas_names.csv (display + search only; arXiv names unchanged).
+  6. Write data/sources.json, data/images.json and data/papers.json for the web page.
 
 arXiv answers are kept in .cache/arxiv.json and data/papers.json; --refresh searches again.
 arXiv asks for at most one request every 3 seconds, so the first full run takes a while.
@@ -289,6 +291,16 @@ def main():
             "main_id": mid, "otype": (r.get("otype") or "").strip(),
         })
     ids = {s["source_id"] for s in src}
+
+    # ---- diskatlas names (positional cross-match, see data/diskatlas_names.csv)
+    da_csv = ROOT / "data" / "diskatlas_names.csv"
+    if da_csv.exists():
+        da = {r["source_id"].strip(): r for r in csv.DictReader(open(da_csv, newline=""))}
+        for s in src:
+            if s["source_id"] in da:
+                s["diskatlas_name"] = da[s["source_id"]]["diskatlas_name"].strip()
+                s["diskatlas_id"] = da[s["source_id"]]["diskatlas_id"].strip()
+        print(f"diskatlas names: {sum('diskatlas_name' in s for s in src)} of {len(da)} matched")
 
     # ---- images
     images, unmatched = scan_images(ids)

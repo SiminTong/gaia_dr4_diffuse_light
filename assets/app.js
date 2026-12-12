@@ -56,7 +56,7 @@
       const [l, b] = equ2gal(s.ra, s.dec);
       return { ...s, l, b, dist: s.parallax > 0 ? 1000 / s.parallax : null,
                cls: s.ppd ? "ppd" : (s.debris ? "debris" : "other"),
-               name: s.main_id || `Gaia DR4 ${s.source_id}` };
+               name: s.diskatlas_name || s.main_id || `Gaia DR4 ${s.source_id}` };
     });
     S.sources.forEach(s => S.byId[s.source_id] = s);
     if (img) { S.images = img.images || {}; S.supp = img.supplementary || {}; }
@@ -123,11 +123,12 @@
     applyFilter(); setView(); markSel();
   }
 
+  const norm = x => (x || "").replace(/^(V\*|EM\*|\*)\s+/, "").replace(/\s+/g, " ").trim().toLowerCase();
   function matches(s) {
     if (S.onlyPPD && !s.ppd) return false;
     if (!S.query) return true;
     const q = S.query.toLowerCase();
-    return (s.main_id || "").toLowerCase().includes(q) || s.source_id.includes(q) || (s.otype || "").toLowerCase().includes(q) || (s.ppd_reason || "").toLowerCase().includes(q);
+    return (s.main_id || "").toLowerCase().includes(q) || (s.diskatlas_name || "").toLowerCase().includes(q) || (s.diskatlas_id || "").includes(q) || s.source_id.includes(q) || (s.otype || "").toLowerCase().includes(q) || (s.ppd_reason || "").toLowerCase().includes(q);
   }
   function applyFilter() {
     let n = 0;
@@ -188,13 +189,13 @@
     const rows = S.sources.filter(matches);
     const k = S.sortK, d = S.sortDir;
     rows.sort((a, b) => {
-      let x = a[k], y = b[k];
+      let x = k === "main_id" ? a.name : a[k], y = k === "main_id" ? b.name : b[k];
       if (k === "ppd") { x = (a.ppd ? 2 : a.debris ? 1 : 0); y = (b.ppd ? 2 : b.debris ? 1 : 0); if (x === y) return a.name.localeCompare(b.name); }
       if (x === undefined || x === null || x === "") return 1; if (y === undefined || y === null || y === "") return -1;
       return (typeof x === "string" ? x.localeCompare(y) : x - y) * d;
     });
     $("#tbl tbody").innerHTML = rows.map(s => `<tr data-id="${s.source_id}" class="${s.cls}${s.source_id === S.sel ? " sel" : ""}">
-      <td>${esc(s.main_id || "—")}</td><td>${s.source_id}</td><td>${esc(s.otype || "")}</td>
+      <td>${s.diskatlas_name || s.main_id ? esc(s.name) : "—"}${s.diskatlas_name && s.main_id && norm(s.main_id) !== norm(s.diskatlas_name) ? ` <span class="muted">(${esc(s.main_id)})</span>` : ""}</td><td>${s.source_id}</td><td>${esc(s.otype || "")}</td>
       <td class="num">${fmt(s.ra, 4)}</td><td class="num">${fmt(s.dec, 4)}</td><td class="num">${fmt(s.parallax, 3)}</td>
       <td class="num">${s.dist ? fmt(s.dist, 0) : "–"}</td><td class="num">${fmt(s.gmag, 2)}</td><td class="num">${fmt(s.ruwe, 2)}</td>
       <td class="num">${s.ppd ? (s.n_papers ?? "·") : ""}</td></tr>`).join("");
@@ -207,7 +208,7 @@
   });
   $("#tbl tbody").addEventListener("click", e => { const tr = e.target.closest("tr"); if (tr) select(tr.dataset.id); });
   $("#dl-csv").addEventListener("click", () => {
-    const hdr = ["source_id", "main_id", "otype", "ppd", "ra", "dec", "parallax", "gmag", "ruwe", "n_papers"];
+    const hdr = ["source_id", "diskatlas_name", "main_id", "otype", "ppd", "ra", "dec", "parallax", "gmag", "ruwe", "n_papers"];
     const lines = [hdr.join(",")].concat(S.sources.filter(matches).map(s => hdr.map(h => { const v = s[h] ?? ""; return /[",]/.test(String(v)) ? `"${String(v).replace(/"/g, '""')}"` : v; }).join(",")));
     download("gaia_dr4_diffuse_light_sources.csv", lines.join("\n"));
   });
@@ -231,6 +232,8 @@
         ${s.otype ? `<span class="badge">SIMBAD: ${esc(s.otype)}</span>` : `<span class="badge">no SIMBAD name in CSV</span>`}</div>
       ${s.ppd_reason ? `<div class="muted" style="font-size:12.5px">${esc(s.ppd_reason)}</div>` : ""}
       <dl class="facts">
+        ${s.diskatlas_name ? `<dt>diskatlas name</dt><dd>${esc(s.diskatlas_name)} <span class="muted">(${esc(s.diskatlas_id)})</span></dd>` : ""}
+        ${s.diskatlas_name && s.main_id ? `<dt>SIMBAD name</dt><dd>${esc(s.main_id)}</dd>` : ""}
         ${s.common_name && s.common_name !== s.main_id ? `<dt>Common name</dt><dd>${esc(s.common_name)}</dd>` : ""}
         <dt>Gaia DR4 source_id</dt><dd>${s.source_id}</dd>
         <dt>RA, Dec (°)</dt><dd>${fmt(s.ra, 4)}, ${fmt(s.dec, 4)}</dd>
