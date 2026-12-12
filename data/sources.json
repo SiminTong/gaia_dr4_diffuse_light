@@ -1,6 +1,6 @@
 {
  "meta": {
-  "built": "2026-12-12 00:31 UTC",
+  "built": "2026-12-12 04:26 UTC",
   "years": [
    2011,
    2026
@@ -34,6 +34,7 @@
    "ppd": true,
    "ppd_reason": "T Tauri star",
    "debris": "",
+   "yso": true,
    "n_images": 1,
    "names": [
     "DZ Cha",
@@ -54,6 +55,7 @@
    "ppd": true,
    "ppd_reason": "T Tauri star",
    "debris": "",
+   "yso": true,
    "n_images": 1,
    "names": [
     "HD 285893",
@@ -74,6 +76,7 @@
    "ppd": true,
    "ppd_reason": "Young stellar object candidate",
    "debris": "",
+   "yso": true,
    "n_images": 1,
    "names": [
     "UCAC4 587-019214"
@@ -93,6 +96,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1
   },
   {
@@ -107,6 +111,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "TYC 3218-2319-1"
@@ -125,6 +130,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "LS III +51 42"
@@ -145,6 +151,7 @@
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "IRAS 16051-3820"
@@ -164,6 +171,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1
   },
   {
@@ -178,6 +186,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1
   },
   {
@@ -192,6 +201,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "CD-54 5573"
@@ -210,6 +220,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "CD-55 5174"
@@ -230,6 +241,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1
   },
   {
@@ -246,6 +258,7 @@
    "ppd": true,
    "ppd_reason": "Herbig Ae/Be star",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "TY CrA",
@@ -266,6 +279,7 @@
    "ppd": true,
    "ppd_reason": "Young stellar object",
    "debris": "",
+   "yso": true,
    "n_images": 1,
    "names": [
     "TOI-610"
@@ -285,6 +299,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "IRAS 08005-2356"
@@ -303,6 +318,7 @@
    "ppd": true,
    "ppd_reason": "Herbig Ae/Be star",
    "debris": "",
+   "yso": true,
    "n_images": 1,
    "names": [
     "LkHa 25"
@@ -322,6 +338,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "2MASS J17181161-2759023"
@@ -340,6 +357,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "IRAS 05533+3022"
@@ -358,6 +376,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1
   },
   {
@@ -372,6 +391,7 @@
    "ppd": true,
    "ppd_reason": "Herbig Ae/Be star",
    "debris": "",
+   "yso": true,
    "n_images": 1,
    "names": [
     "BO Cep",
@@ -392,6 +412,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "R Cap"
@@ -410,6 +431,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "IRAS 16567-3627"
@@ -428,6 +450,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1
   },
   {
@@ -444,6 +467,7 @@
    "ppd": true,
    "ppd_reason": "Young stellar object candidate",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "UCAC4 095-036343"
@@ -463,6 +487,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "IRAS 18019-3403"
@@ -481,6 +506,7 @@
    "ppd": true,
    "ppd_reason": "T Tauri star",
    "debris": "",
+   "yso": true,
    "n_images": 1,
    "names": [
     "2MASS J05065551-0321132"
@@ -500,6 +526,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "HM Sge",
@@ -519,6 +546,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "IRAS 18582+0001"
@@ -537,6 +565,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "IRAS 23304+6147"
@@ -555,6 +584,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "RU Vir"
@@ -573,6 +603,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "HD 325037",
@@ -594,6 +625,7 @@
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "HD 135344B",
@@ -615,6 +647,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "CD-53 7049"
@@ -633,6 +666,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "QY Sge",
@@ -652,6 +686,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "HD 161796",
@@ -671,6 +706,7 @@
    "ppd": true,
    "ppd_reason": "Herbig Ae/Be star",
    "debris": "",
+   "yso": true,
    "n_images": 1,
    "names": [
     "BH Cep",
@@ -691,6 +727,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1
   },
   {
@@ -707,6 +744,7 @@
    "ppd": true,
    "ppd_reason": "Herbig Be star with a well-studied protoplanetary disk (SIMBAD otype Be*)",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "HD 100546",
@@ -727,6 +765,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "IRC -30364"
@@ -745,6 +784,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1
   },
   {
@@ -761,6 +801,7 @@
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "AT Pyx",
@@ -781,6 +822,7 @@
    "ppd": true,
    "ppd_reason": "T Tauri star",
    "debris": "",
+   "yso": true,
    "n_images": 1,
    "names": [
     "HD 256959",
@@ -801,6 +843,7 @@
    "ppd": true,
    "ppd_reason": "Young stellar object",
    "debris": "",
+   "yso": true,
    "n_images": 1,
    "names": [
     "HD 221087",
@@ -821,6 +864,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "IRAS 23353+4704"
@@ -839,6 +883,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "IRC +10420"
@@ -857,6 +902,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "HD 330036",
@@ -878,6 +924,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "HD 319139",
@@ -899,6 +946,7 @@
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "HD 34700",
@@ -921,6 +969,7 @@
    "ppd": true,
    "ppd_reason": "Young stellar object",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "BN CrA",
@@ -943,6 +992,7 @@
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "CS Cha",
@@ -963,6 +1013,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "IRAS 19422+1438"
@@ -981,6 +1032,7 @@
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
+   "yso": true,
    "n_images": 1,
    "names": [
     "IRAS 17481-1415"
@@ -1000,6 +1052,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "IRAS 20226+2331"
@@ -1018,6 +1071,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "CD-53 5736"
@@ -1038,6 +1092,7 @@
    "ppd": true,
    "ppd_reason": "Herbig Ae/Be star",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "CQ Tau",
@@ -1058,6 +1113,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "BZ Pyx",
@@ -1077,6 +1133,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1
   },
   {
@@ -1091,6 +1148,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "LEE 333"
@@ -1109,6 +1167,7 @@
    "ppd": true,
    "ppd_reason": "Herbig Ae/Be star",
    "debris": "",
+   "yso": true,
    "n_images": 1,
    "names": [
     "V645 Cyg",
@@ -1129,6 +1188,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "WRAY 16-221"
@@ -1147,6 +1207,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "LS 5054"
@@ -1167,6 +1228,7 @@
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "SY Cha",
@@ -1187,6 +1249,7 @@
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
+   "yso": true,
    "n_images": 1,
    "names": [
     "HD 290500",
@@ -1207,6 +1270,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "IRAS 09449-5725"
@@ -1227,6 +1291,7 @@
    "ppd": true,
    "ppd_reason": "T Tauri star",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "WW Cha",
@@ -1247,6 +1312,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "HD 70379",
@@ -1266,6 +1332,7 @@
    "ppd": true,
    "ppd_reason": "T Tauri star",
    "debris": "",
+   "yso": true,
    "n_images": 1,
    "names": [
     "2MASS J12174750-5943590"
@@ -1285,6 +1352,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "HD 235858",
@@ -1304,6 +1372,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "TYC 5713-299-1"
@@ -1322,6 +1391,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "AF Crt"
@@ -1340,6 +1410,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "LS IV -15 3"
@@ -1358,6 +1429,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "OH 017.1-01.2"
@@ -1376,6 +1448,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "TYC 9042-1767-1"
@@ -1396,6 +1469,7 @@
    "ppd": true,
    "ppd_reason": "Herbig Ae/Be star",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "HD 250550",
@@ -1416,6 +1490,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "HD 115299",
@@ -1435,6 +1510,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "2MASS J17390762-2348113"
@@ -1455,6 +1531,7 @@
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "V721 CrA",
@@ -1475,6 +1552,7 @@
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
+   "yso": true,
    "n_images": 1,
    "names": [
     "TYC 3608-2167-1"
@@ -1494,6 +1572,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "IRAS 18340-1302"
@@ -1512,6 +1591,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "V709 Cyg",
@@ -1533,6 +1613,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1
   },
   {
@@ -1549,6 +1630,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1
   },
   {
@@ -1565,6 +1647,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1
   },
   {
@@ -1579,6 +1662,7 @@
    "ppd": true,
    "ppd_reason": "Herbig Ae/Be star",
    "debris": "",
+   "yso": true,
    "n_images": 1,
    "names": [
     "SS73 44"
@@ -1600,6 +1684,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1
   },
   {
@@ -1614,6 +1699,7 @@
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
+   "yso": true,
    "n_images": 1,
    "names": [
     "GM Cep",
@@ -1634,6 +1720,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1
   },
   {
@@ -1648,6 +1735,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "PN Cn 3-1"
@@ -1666,6 +1754,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "IRAS 13067-6426"
@@ -1684,6 +1773,7 @@
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
+   "yso": true,
    "n_images": 1,
    "names": [
     "HD 68695",
@@ -1704,6 +1794,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1
   },
   {
@@ -1718,6 +1809,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1
   },
   {
@@ -1732,6 +1824,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "AU Vul",
@@ -1751,6 +1844,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "ATO J280.3711-12.8472"
@@ -1769,6 +1863,7 @@
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
+   "yso": true,
    "n_images": 1,
    "names": [
     "LkHa 120"
@@ -1788,6 +1883,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "IRAS 17574-3053"
@@ -1806,6 +1902,7 @@
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
+   "yso": true,
    "n_images": 1,
    "names": [
     "V2325 Ori",
@@ -1826,6 +1923,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "T Dra"
@@ -1846,6 +1944,7 @@
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "CD-23 12840B"
@@ -1865,6 +1964,7 @@
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
+   "yso": true,
    "n_images": 1,
    "names": [
     "epsilon Cha 7",
@@ -1888,6 +1988,7 @@
    "ppd": true,
    "ppd_reason": "T Tauri star",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "IRAS 18489-3703"
@@ -1907,6 +2008,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "IRAS 22269+5316"
@@ -1927,6 +2029,7 @@
    "ppd": true,
    "ppd_reason": "T Tauri star",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "GW Ori",
@@ -1947,6 +2050,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "HD 220615B",
@@ -1966,6 +2070,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "TYC 3560-1074-1"
@@ -1984,6 +2089,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "IRAS 16347-4026"
@@ -2002,6 +2108,7 @@
    "ppd": true,
    "ppd_reason": "T Tauri star",
    "debris": "",
+   "yso": true,
    "n_images": 1,
    "names": [
     "LkHa 209"
@@ -2021,6 +2128,7 @@
    "ppd": true,
    "ppd_reason": "T Tauri star",
    "debris": "",
+   "yso": true,
    "n_images": 1,
    "names": [
     "WRAY 15-813"
@@ -2042,6 +2150,7 @@
    "ppd": false,
    "ppd_reason": "Edge-on debris disk (SIMBAD otype Or*)",
    "debris": "Edge-on debris disk",
+   "yso": false,
    "n_images": 1,
    "names": [
     "HD 111520",
@@ -2063,6 +2172,7 @@
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "2MASS J16064794-1841437"
@@ -2082,6 +2192,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "SS 336"
@@ -2100,6 +2211,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "Hen 3-938"
@@ -2120,6 +2232,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1
   },
   {
@@ -2134,6 +2247,7 @@
    "ppd": true,
    "ppd_reason": "Herbig Ae/Be star",
    "debris": "",
+   "yso": true,
    "n_images": 1,
    "names": [
     "MWC 300"
@@ -2153,6 +2267,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "AI CMi",
@@ -2172,6 +2287,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "TYC 8149-188-1"
@@ -2190,6 +2306,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1
   },
   {
@@ -2204,6 +2321,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "PN Me 1-1"
@@ -2224,6 +2342,7 @@
    "ppd": true,
    "ppd_reason": "T Tauri star",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "V1098 Sco",
@@ -2244,6 +2363,7 @@
    "ppd": true,
    "ppd_reason": "Young stellar object",
    "debris": "",
+   "yso": true,
    "n_images": 1,
    "names": [
     "NGC 6910 SIC 6"
@@ -2265,6 +2385,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "Edge-on debris disk",
+   "yso": false,
    "n_images": 1,
    "names": [
     "HD 32297",
@@ -2286,6 +2407,7 @@
    "ppd": true,
    "ppd_reason": "Herbig Ae/Be star",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "HD 179218",
@@ -2306,6 +2428,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "IRAS 10171-6205"
@@ -2324,6 +2447,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "2MASS J18271988-2202526"
@@ -2344,6 +2468,7 @@
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "SZ Cha",
@@ -2364,6 +2489,7 @@
    "ppd": true,
    "ppd_reason": "Young stellar object",
    "debris": "",
+   "yso": true,
    "n_images": 1,
    "names": [
     "HD 287841",
@@ -2386,6 +2512,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1
   },
   {
@@ -2400,6 +2527,7 @@
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
+   "yso": true,
    "n_images": 1,
    "names": [
     "CPD-40 2663"
@@ -2419,6 +2547,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "V340 Ser",
@@ -2438,6 +2567,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1
   },
   {
@@ -2452,6 +2582,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "WRAY 15-222"
@@ -2470,6 +2601,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "IRAS 17389-2504"
@@ -2488,6 +2620,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "UCAC4 249-081616"
@@ -2506,6 +2639,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "IRAS 18385-1800"
@@ -2524,6 +2658,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "CD-48 7859"
@@ -2542,6 +2677,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "TYC 7127-1302-1"
@@ -2560,6 +2696,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "IRAS 15210-6554"
@@ -2578,6 +2715,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "HD 51585",
@@ -2597,6 +2735,7 @@
    "ppd": true,
    "ppd_reason": "T Tauri star",
    "debris": "",
+   "yso": true,
    "n_images": 1,
    "names": [
     "WRAY 15-934"
@@ -2616,6 +2755,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1
   },
   {
@@ -2630,6 +2770,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "HD 268835",
@@ -2651,6 +2792,7 @@
    "ppd": true,
    "ppd_reason": "Young stellar object",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "S CrA B",
@@ -2672,6 +2814,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "HD 149427",
@@ -2691,6 +2834,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "BP Psc"
@@ -2711,6 +2855,7 @@
    "ppd": true,
    "ppd_reason": "T Tauri star",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "MY Lup",
@@ -2731,6 +2876,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "IRAS 15220-4636"
@@ -2749,6 +2895,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "HD 141969",
@@ -2770,6 +2917,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "AR Pup",
@@ -2789,6 +2937,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "CPD-57 937"
@@ -2807,6 +2956,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "IRAS 18489-0629"
@@ -2825,6 +2975,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1
   },
   {
@@ -2839,6 +2990,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "IRAS 11387-6113"
@@ -2857,6 +3009,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1
   },
   {
@@ -2871,6 +3024,7 @@
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
+   "yso": true,
    "n_images": 1,
    "names": [
     "LR Cyg",
@@ -2891,6 +3045,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "TYC 5333-2125-1"
@@ -2909,6 +3064,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "RY Sct",
@@ -2928,6 +3084,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "IRAS 17017-3208"
@@ -2946,6 +3103,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "PU Vul",
@@ -2965,6 +3123,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "LS 5112"
@@ -2983,6 +3142,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "V524 Cyg",
@@ -3002,6 +3162,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "BD-18 4436"
@@ -3020,6 +3181,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "NGC 3242"
@@ -3040,6 +3202,7 @@
    "ppd": true,
    "ppd_reason": "Herbig Ae/Be star",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "V1366 Ori",
@@ -3060,6 +3223,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "CD-53 4543"
@@ -3078,6 +3242,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "R Vol"
@@ -3096,6 +3261,7 @@
    "ppd": true,
    "ppd_reason": "Herbig Ae/Be star",
    "debris": "",
+   "yso": true,
    "n_images": 1,
    "names": [
     "T Ori",
@@ -3116,6 +3282,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "I-588"
@@ -3134,6 +3301,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "CD-59 6142"
@@ -3152,6 +3320,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "MWC 939"
@@ -3170,6 +3339,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "IRAS 13313-5838"
@@ -3190,6 +3360,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "HD 101584",
@@ -3209,6 +3380,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "IRAS 12400-6458"
@@ -3227,6 +3399,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "GGR 44"
@@ -3245,6 +3418,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "TYC 8166-659-1"
@@ -3263,6 +3437,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1
   },
   {
@@ -3277,6 +3452,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "StHA 62"
@@ -3295,6 +3471,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "IRAS 17007-3229"
@@ -3313,6 +3490,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "V448 Lac",
@@ -3332,6 +3510,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1
   },
   {
@@ -3346,6 +3525,7 @@
    "ppd": true,
    "ppd_reason": "T Tauri star",
    "debris": "",
+   "yso": true,
    "n_images": 1,
    "names": [
     "WRAY 15-488"
@@ -3367,6 +3547,7 @@
    "ppd": true,
    "ppd_reason": "Herbig Ae/Be star",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "V351 Ori",
@@ -3387,6 +3568,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "TYC 6245-289-1"
@@ -3405,6 +3587,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "LSPM J1547+2241"
@@ -3425,6 +3608,7 @@
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "V935 Sco",
@@ -3445,6 +3629,7 @@
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
+   "yso": true,
    "n_images": 1,
    "names": [
     "theta2 Ori C",
@@ -3465,6 +3650,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "IRAS 18079-3003"
@@ -3483,6 +3669,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "LS II +34 26"
@@ -3501,6 +3688,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "UCAC4 418-012824"
@@ -3519,6 +3707,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "TYC 7340-565-1"
@@ -3539,6 +3728,7 @@
    "ppd": true,
    "ppd_reason": "T Tauri star",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "TW Hya",
@@ -3559,6 +3749,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "TYC 4466-933-1"
@@ -3577,6 +3768,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "RS Lac",
@@ -3596,6 +3788,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "TYC 8846-197-1"
@@ -3614,6 +3807,7 @@
    "ppd": true,
    "ppd_reason": "T Tauri star",
    "debris": "",
+   "yso": true,
    "n_images": 1,
    "names": [
     "StHA 47"
@@ -3633,6 +3827,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "IRAS 13203-5917"
@@ -3651,6 +3846,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "IRAS 15482-5741"
@@ -3669,6 +3865,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "Gaia DR3 2013665837300984064"
@@ -3687,6 +3884,7 @@
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
+   "yso": true,
    "n_images": 1,
    "names": [
     "V2299 Ori",
@@ -3709,6 +3907,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1
   },
   {
@@ -3725,6 +3924,7 @@
    "ppd": true,
    "ppd_reason": "T Tauri star",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "UX Tau A",
@@ -3747,6 +3947,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "SOPS IV a-266"
@@ -3765,6 +3966,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "TYC 718-1107-1"
@@ -3785,6 +3987,7 @@
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "T Cha",
@@ -3805,6 +4008,7 @@
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
+   "yso": true,
    "n_images": 1,
    "names": [
     "ASAS J121206-6554.9"
@@ -3824,6 +4028,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "IRAS 16297-4604"
@@ -3842,6 +4047,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "HD 331319",
@@ -3863,6 +4069,7 @@
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "LkHa 190"
@@ -3884,6 +4091,7 @@
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "Hen 3-545"
@@ -3903,6 +4111,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "CPD-64 2939"
@@ -3921,6 +4130,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "HD 341617",
@@ -3940,6 +4150,7 @@
    "ppd": true,
    "ppd_reason": "Herbig Ae/Be star",
    "debris": "",
+   "yso": true,
    "n_images": 1,
    "names": [
     "AS 441"
@@ -3959,6 +4170,7 @@
    "ppd": true,
    "ppd_reason": "Herbig Ae/Be star",
    "debris": "",
+   "yso": true,
    "n_images": 1,
    "names": [
     "SS 103"
@@ -3978,6 +4190,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "V1280 Sco",
@@ -3999,6 +4212,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "Debris disk",
+   "yso": false,
    "n_images": 1,
    "names": [
     "HD 146897",
@@ -4018,6 +4232,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "IRAS 05113+1347"
@@ -4036,6 +4251,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "IRAS 12481-4903"
@@ -4054,6 +4270,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1
   },
   {
@@ -4068,6 +4285,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "IRAS 13110-6629"
@@ -4086,6 +4304,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1
   },
   {
@@ -4102,6 +4321,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "CD-27 11501A"
@@ -4120,6 +4340,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "ATO J118.5884-23.0198"
@@ -4138,6 +4359,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "IRAS 18020-3207"
@@ -4158,6 +4380,7 @@
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "TYC 6213-1122-1"
@@ -4177,6 +4400,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1
   },
   {
@@ -4191,6 +4415,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "TYC 1612-780-1"
@@ -4209,6 +4434,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "UCAC4 791-034828"
@@ -4227,6 +4453,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "V1137 Aql",
@@ -4246,6 +4473,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "IRAS 17579-3121"
@@ -4264,6 +4492,7 @@
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
+   "yso": true,
    "n_images": 1,
    "names": [
     "MWC 349A",
@@ -4284,6 +4513,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1
   },
   {
@@ -4300,6 +4530,7 @@
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "THA 15-12"
@@ -4319,6 +4550,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1
   },
   {
@@ -4335,6 +4567,7 @@
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "RY Lup",
@@ -4357,6 +4590,7 @@
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": []
   },
@@ -4372,6 +4606,7 @@
    "ppd": true,
    "ppd_reason": "Young stellar object",
    "debris": "",
+   "yso": true,
    "n_images": 1,
    "names": [
     "IRAS 04585+0628"
@@ -4393,6 +4628,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "HD 45677",
@@ -4414,6 +4650,7 @@
    "ppd": true,
    "ppd_reason": "T Tauri star",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "BD-08 1115"
@@ -4433,6 +4670,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "IRAS 20102+4003"
@@ -4451,6 +4689,7 @@
    "ppd": true,
    "ppd_reason": "Young stellar object candidate",
    "debris": "",
+   "yso": true,
    "n_images": 1,
    "names": [
     "Trumpler 14 MJ 315"
@@ -4470,6 +4709,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "47"
@@ -4488,6 +4728,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "MWC 645"
@@ -4506,6 +4747,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "IRAS 18025-3906"
@@ -4524,6 +4766,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "HD 306753",
@@ -4543,6 +4786,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "IRAS 18207-1956"
@@ -4561,6 +4805,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "IRAS 16506-3605"
@@ -4579,6 +4824,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "Hen 3-1634"
@@ -4597,6 +4843,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "RR Tel",
@@ -4616,6 +4863,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "mu2 Her A",
@@ -4635,6 +4883,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "G 215-41"
@@ -4653,6 +4902,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "LS 1351"
@@ -4671,6 +4921,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "HD 138403",
@@ -4690,6 +4941,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1
   },
   {
@@ -4704,6 +4956,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "TYC 5906-85-1"
@@ -4722,6 +4975,7 @@
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
+   "yso": true,
    "n_images": 1,
    "names": [
     "KZ Ori",
@@ -4742,6 +4996,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "IRAS 18075-3000"
@@ -4760,6 +5015,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "CD-49 11554"
@@ -4780,6 +5036,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "IW Car",
@@ -4799,6 +5056,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "HD 176510",
@@ -4818,6 +5076,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "TW Aql",
@@ -4837,6 +5096,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "HD 187885",
@@ -4856,6 +5116,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "IRAS 10596-6037"
@@ -4874,6 +5135,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "UCAC2 4394248"
@@ -4892,6 +5154,7 @@
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
+   "yso": true,
    "n_images": 1,
    "names": [
     "TYC 4601-1543-1"
@@ -4913,6 +5176,7 @@
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "HD 87643",
@@ -4933,6 +5197,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1
   },
   {
@@ -4949,6 +5214,7 @@
    "ppd": true,
    "ppd_reason": "Herbig Ae/Be star",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "HD 100453",
@@ -4969,6 +5235,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "CD-62 1103"
@@ -4987,6 +5254,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "IRAS 12360-5740"
@@ -5007,6 +5275,7 @@
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "Haro 1-8"
@@ -5026,6 +5295,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "PM2000 79056"
@@ -5046,6 +5316,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1
   },
   {
@@ -5060,6 +5331,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "IRAS 11353-5456"
@@ -5078,6 +5350,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "IRAS 18158-3445"
@@ -5096,6 +5369,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "MWC 342"
@@ -5116,6 +5390,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "Debris disk",
+   "yso": false,
    "n_images": 1,
    "names": [
     "HD 129590",
@@ -5135,6 +5410,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1
   },
   {
@@ -5149,6 +5425,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1
   },
   {
@@ -5163,6 +5440,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "IRAS 15556-5444"
@@ -5181,6 +5459,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "V2053 Oph",
@@ -5200,6 +5479,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "ZTF J221758.24+644257.2"
@@ -5218,6 +5498,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "IRAS 08143-4406"
@@ -5236,6 +5517,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "Gaia DR3 2920462587441265536"
@@ -5254,6 +5536,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "CD-40 632"
@@ -5272,6 +5555,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "AS 373"
@@ -5290,6 +5574,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "LSE 63"
@@ -5308,6 +5593,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1
   },
   {
@@ -5322,6 +5608,7 @@
    "ppd": true,
    "ppd_reason": "T Tauri candidate",
    "debris": "",
+   "yso": true,
    "n_images": 1,
    "names": [
     "IRAS 04114+1150"
@@ -5343,6 +5630,7 @@
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "CT Cha",
@@ -5363,6 +5651,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "IRAS 20000+3239"
@@ -5381,6 +5670,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1
   },
   {
@@ -5395,6 +5685,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "TYC 4293-103-1"
@@ -5413,6 +5704,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "IRAS 16097-4051"
@@ -5433,6 +5725,7 @@
    "ppd": true,
    "ppd_reason": "Young stellar object",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "WRAY 15-788"
@@ -5452,6 +5745,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "IRAS 17364-1238"
@@ -5470,6 +5764,7 @@
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
+   "yso": true,
    "n_images": 1,
    "names": [
     "THA 35-II-3"
@@ -5489,6 +5784,7 @@
    "ppd": true,
    "ppd_reason": "Young stellar object",
    "debris": "",
+   "yso": true,
    "n_images": 1,
    "names": [
     "2MASS J18450591-0059009"
@@ -5508,6 +5804,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "HD 269006",
@@ -5527,6 +5824,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1
   },
   {
@@ -5541,6 +5839,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "PN K 2-16"
@@ -5559,6 +5858,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "HD 164891",
@@ -5578,6 +5878,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "IRAS 18321-1401"
@@ -5596,6 +5897,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "V1956 Sgr",
@@ -5615,6 +5917,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "IC 3568"
@@ -5633,6 +5936,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "TYC 419-1318-1"
@@ -5651,6 +5955,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1
   },
   {
@@ -5665,6 +5970,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "LS 4950"
@@ -5685,6 +5991,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1
   },
   {
@@ -5699,6 +6006,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "TYC 8357-27-1"
@@ -5717,6 +6025,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "CD-57 6722"
@@ -5737,6 +6046,7 @@
    "ppd": true,
    "ppd_reason": "T Tauri star",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "WRAY 15-1443"
@@ -5756,6 +6066,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "IRAS 17334-4243"
@@ -5774,6 +6085,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "NGC 6210"
@@ -5792,6 +6104,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "TYC 9018-717-1"
@@ -5810,6 +6123,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "WRAY 15-1269"
@@ -5828,6 +6142,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "V Cyg",
@@ -5847,6 +6162,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "WRAY 16-400"
@@ -5865,6 +6181,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "IRAS 19094+0006"
@@ -5883,6 +6200,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1
   },
   {
@@ -5897,6 +6215,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "34-26"
@@ -5915,6 +6234,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "CPD-56 8032"
@@ -5933,6 +6253,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "IRAS 14325-6428"
@@ -5951,6 +6272,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "RX Pup",
@@ -5970,6 +6292,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1
   },
   {
@@ -5984,6 +6307,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "AS 210"
@@ -6004,6 +6328,7 @@
    "ppd": true,
    "ppd_reason": "T Tauri star",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "V1094 Sco",
@@ -6024,6 +6349,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "UCAC4 220-017743"
@@ -6042,6 +6368,7 @@
    "ppd": true,
    "ppd_reason": "T Tauri star",
    "debris": "",
+   "yso": true,
    "n_images": 1,
    "names": [
     "AS 119"
@@ -6061,6 +6388,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1
   },
   {
@@ -6075,6 +6403,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "IRAS 18213-2257"
@@ -6095,6 +6424,7 @@
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "V1012 Ori",
@@ -6115,6 +6445,7 @@
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
+   "yso": true,
    "n_images": 1,
    "names": [
     "ASAS J115946-6101.1"
@@ -6136,6 +6467,7 @@
    "ppd": true,
    "ppd_reason": "T Tauri star",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "CD-40 8434"
@@ -6155,6 +6487,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "HD 335675",
@@ -6176,6 +6509,7 @@
    "ppd": true,
    "ppd_reason": "T Tauri star",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "DoAr 25"
@@ -6195,6 +6529,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "TYC 2128-2121-1"
@@ -6213,6 +6548,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "2MASS J09211077-1623290"
@@ -6231,6 +6567,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "HD 321589",
@@ -6250,6 +6587,7 @@
    "ppd": true,
    "ppd_reason": "Young stellar object",
    "debris": "",
+   "yso": true,
    "n_images": 1,
    "names": [
     "CD-42 4255"
@@ -6269,6 +6607,7 @@
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
+   "yso": true,
    "n_images": 1,
    "names": [
     "LkHa 321"
@@ -6288,6 +6627,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "V379 Lyr"
@@ -6306,6 +6646,7 @@
    "ppd": true,
    "ppd_reason": "Herbig Ae/Be star",
    "debris": "",
+   "yso": true,
    "n_images": 1,
    "names": [
     "AS 443"
@@ -6327,6 +6668,7 @@
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "DR Tau",
@@ -6347,6 +6689,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "TYC 4810-2193-1"
@@ -6367,6 +6710,7 @@
    "ppd": true,
    "ppd_reason": "Young stellar object candidate",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "IRAS 19205-0746"
@@ -6386,6 +6730,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "IRAS 19386+0155"
@@ -6406,6 +6751,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1
   },
   {
@@ -6420,6 +6766,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "HD 96576",
@@ -6439,6 +6786,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "IRAS 12456-4226"
@@ -6457,6 +6805,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1
   },
   {
@@ -6471,6 +6820,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "IRAS 18106-2423"
@@ -6491,6 +6841,7 @@
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "ATO J241.0901-21.5080"
@@ -6512,6 +6863,7 @@
    "ppd": true,
    "ppd_reason": "T Tauri star",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "2MASS J16100501-2132318"
@@ -6533,6 +6885,7 @@
    "ppd": true,
    "ppd_reason": "Herbig Ae/Be star",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "HD 97048",
@@ -6553,6 +6906,7 @@
    "ppd": true,
    "ppd_reason": "T Tauri star",
    "debris": "",
+   "yso": true,
    "n_images": 1,
    "names": [
     "2MASS J05422123+2236471"
@@ -6572,6 +6926,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1
   },
   {
@@ -6586,6 +6941,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "HD 273721",
@@ -6605,6 +6961,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1
   },
   {
@@ -6621,6 +6978,7 @@
    "ppd": true,
    "ppd_reason": "T Tauri star",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "CPD-68 1894"
@@ -6642,6 +7000,7 @@
    "ppd": true,
    "ppd_reason": "T Tauri star",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "SR 21A",
@@ -6662,6 +7021,7 @@
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
+   "yso": true,
    "n_images": 1,
    "names": [
     "Haro 7-1"
@@ -6681,6 +7041,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "TYC 5122-712-1"
@@ -6701,6 +7062,7 @@
    "ppd": true,
    "ppd_reason": "Young stellar object / Orion variable",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "SR 4"
@@ -6720,6 +7082,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1,
    "names": [
     "IC 4593"
@@ -6738,6 +7101,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1
   },
   {
@@ -6752,6 +7116,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1
   },
   {
@@ -6768,6 +7133,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1
   },
   {
@@ -6782,6 +7148,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1
   },
   {
@@ -6796,6 +7163,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1
   },
   {
@@ -6810,6 +7178,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1
   },
   {
@@ -6824,6 +7193,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1
   },
   {
@@ -6838,6 +7208,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1
   },
   {
@@ -6852,6 +7223,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1
   },
   {
@@ -6866,6 +7238,7 @@
    "ppd": false,
    "ppd_reason": "",
    "debris": "",
+   "yso": false,
    "n_images": 1
   }
  ]

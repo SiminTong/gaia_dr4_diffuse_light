@@ -55,7 +55,7 @@
     S.sources = src.sources.map(s => {
       const [l, b] = equ2gal(s.ra, s.dec);
       return { ...s, l, b, dist: s.parallax > 0 ? 1000 / s.parallax : null,
-               cls: s.ppd ? "ppd" : (s.debris ? "debris" : "other"),
+               cls: s.yso ? "yso" : s.ppd ? "ppd" : (s.debris ? "debris" : "other"),
                name: s.diskatlas_name || s.main_id || `Gaia DR4 ${s.source_id}` };
     });
     S.sources.forEach(s => S.byId[s.source_id] = s);
@@ -65,7 +65,8 @@
       S.sources.forEach(s => { if (pap[s.source_id]) s.n_papers = pap[s.source_id].n; });
     }
     $("#n-total").textContent = S.sources.length;
-    $("#n-ppd").textContent = S.sources.filter(s => s.ppd).length;
+    $("#n-ppd").textContent = S.sources.filter(s => s.ppd && !s.yso).length;
+    $("#n-yso").textContent = S.sources.filter(s => s.yso).length;
     const nImg = Object.keys(S.images).length, nPap = Object.keys(S.papers).length;
     $("#build-info").innerHTML =
       `Data built ${esc(S.meta.built || "?")}. ` +
@@ -111,7 +112,7 @@
     tf.textContent = S.frame === "equ" ? "ICRS (RA, Dec) · dashed: Galactic plane" : "Galactic (l, b) · dashed: celestial equator";
 
     // draw "other" first so disks sit on top
-    const order = [...S.sources].sort((a, b) => ({ other: 0, debris: 1, ppd: 2 }[a.cls] - { other: 0, debris: 1, ppd: 2 }[b.cls]));
+    const order = [...S.sources].sort((a, b) => ({ other: 0, debris: 1, yso: 2, ppd: 3 }[a.cls] - { other: 0, debris: 1, yso: 2, ppd: 3 }[b.cls]));
     const pts = el("g", { id: "pts" }, g);
     for (const s of order) {
       const [x, y] = proj(...lonlat(s));
@@ -125,7 +126,7 @@
 
   const norm = x => (x || "").replace(/^(V\*|EM\*|\*)\s+/, "").replace(/\s+/g, " ").trim().toLowerCase();
   function matches(s) {
-    if (S.onlyPPD && !s.ppd) return false;
+    if (S.onlyPPD && !(s.ppd && !s.yso)) return false;
     if (!S.query) return true;
     const q = S.query.toLowerCase();
     return (s.main_id || "").toLowerCase().includes(q) || (s.diskatlas_name || "").toLowerCase().includes(q) || (s.diskatlas_id || "").includes(q) || s.source_id.includes(q) || (s.otype || "").toLowerCase().includes(q) || (s.ppd_reason || "").toLowerCase().includes(q);
@@ -165,7 +166,7 @@
     const t = e.target; const tip = $("#tooltip");
     if (t.classList && t.classList.contains("src")) {
       const s = S.byId[t.dataset.id];
-      tip.innerHTML = `<b>${esc(s.name)}</b><br>${esc(s.otype || "no SIMBAD type")}${s.ppd ? " · disk host" : ""}<br><span class="muted">G = ${fmt(s.gmag, 2)} · ϖ = ${fmt(s.parallax, 2)} mas</span>`;
+      tip.innerHTML = `<b>${esc(s.name)}</b><br>${esc(s.otype || "no SIMBAD type")}${s.yso ? " · young stellar object" : s.ppd ? " · disk host" : ""}<br><span class="muted">G = ${fmt(s.gmag, 2)} · ϖ = ${fmt(s.parallax, 2)} mas</span>`;
       const r = $("#map-wrap").getBoundingClientRect();
       tip.style.left = (e.clientX - r.left + 14) + "px"; tip.style.top = (e.clientY - r.top + 10) + "px"; tip.hidden = false;
     } else tip.hidden = true;
@@ -190,7 +191,7 @@
     const k = S.sortK, d = S.sortDir;
     rows.sort((a, b) => {
       let x = k === "main_id" ? a.name : a[k], y = k === "main_id" ? b.name : b[k];
-      if (k === "ppd") { x = (a.ppd ? 2 : a.debris ? 1 : 0); y = (b.ppd ? 2 : b.debris ? 1 : 0); if (x === y) return a.name.localeCompare(b.name); }
+      if (k === "ppd") { x = (a.yso ? 2 : a.ppd ? 3 : a.debris ? 1 : 0); y = (b.yso ? 2 : b.ppd ? 3 : b.debris ? 1 : 0); if (x === y) return a.name.localeCompare(b.name); }
       if (x === undefined || x === null || x === "") return 1; if (y === undefined || y === null || y === "") return -1;
       return (typeof x === "string" ? x.localeCompare(y) : x - y) * d;
     });
@@ -208,7 +209,7 @@
   });
   $("#tbl tbody").addEventListener("click", e => { const tr = e.target.closest("tr"); if (tr) select(tr.dataset.id); });
   $("#dl-csv").addEventListener("click", () => {
-    const hdr = ["source_id", "diskatlas_name", "main_id", "otype", "ppd", "ra", "dec", "parallax", "gmag", "ruwe", "n_papers"];
+    const hdr = ["source_id", "diskatlas_name", "main_id", "otype", "ppd", "yso", "ra", "dec", "parallax", "gmag", "ruwe", "n_papers"];
     const lines = [hdr.join(",")].concat(S.sources.filter(matches).map(s => hdr.map(h => { const v = s[h] ?? ""; return /[",]/.test(String(v)) ? `"${String(v).replace(/"/g, '""')}"` : v; }).join(",")));
     download("gaia_dr4_diffuse_light_sources.csv", lines.join("\n"));
   });
@@ -228,7 +229,7 @@
     const gaiaURL = `https://gea.esac.esa.int/archive/`;
     body.innerHTML = `
       <h2>${esc(s.name)}</h2>
-      <div>${s.ppd ? `<span class="badge ppd">Protoplanetary-disk host</span>` : ""}${s.debris ? `<span class="badge debris">${esc(s.debris)}</span>` : ""}
+      <div>${s.yso ? `<span class="badge yso">Young stellar object</span>` : s.ppd ? `<span class="badge ppd">Protoplanetary-disk host</span>` : ""}${s.debris ? `<span class="badge debris">${esc(s.debris)}</span>` : ""}
         ${s.otype ? `<span class="badge">SIMBAD: ${esc(s.otype)}</span>` : `<span class="badge">no SIMBAD name in CSV</span>`}</div>
       ${s.ppd_reason ? `<div class="muted" style="font-size:12.5px">${esc(s.ppd_reason)}</div>` : ""}
       <dl class="facts">

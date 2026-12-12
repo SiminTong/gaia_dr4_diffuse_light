@@ -313,6 +313,9 @@ def main():
     for s in src:
         s["ppd"], s["ppd_reason"] = classify(s["main_id"], s["otype"])
         s["debris"] = DEBRIS.get(s["main_id"], "")
+        # disk hosts not (yet) in diskatlas are labelled young stellar objects on the page;
+        # they stay in the arXiv search (ppd flag unchanged)
+        s["yso"] = bool(s["ppd"] and not s.get("diskatlas_name"))
         s["n_images"] = len(images.get(s["source_id"], []))
         if s["main_id"]:
             s["names"] = common_names(s["main_id"])
